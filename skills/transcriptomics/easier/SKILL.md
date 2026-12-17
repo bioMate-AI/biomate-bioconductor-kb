@@ -7,6 +7,14 @@ user-invocable: false
 
 # easier
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** progeny, easierData, dorothea, decoupleR, quantiseqr, ROCR, ggplot2, ggpubr, DESeq2, dplyr, tidyr, tibble, matrixStats, rlang, BiocParallel, reshape2, rstatix, ggrepel, magrittr, coin
+- **Install:** `BiocManager::install("easier")`
+
 ## Workflows
 
 ### Standard Workflow

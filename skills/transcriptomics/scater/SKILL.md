@@ -17,9 +17,9 @@ Single-cell RNA-seq QC, normalization, and visualization toolkit. Provides perCe
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.40.1 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.42.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** SingleCellExperiment, scuttle, ggplot2
-- **Imports:** Matrix, BiocGenerics, S4Vectors, SummarizedExperiment, MatrixGenerics, SparseArray, DelayedArray, beachmat, BiocNeighbors, BiocSingular, BiocParallel, rlang, ggbeeswarm, viridis, Rtsne, RColorBrewer, RcppML, uwot, pheatmap, ggrepel, ggrastr
+- **Imports:** Matrix, BiocGenerics, S4Vectors, SummarizedExperiment, MatrixGenerics, SparseArray, DelayedArray, beachmat, BiocNeighbors, BiocSingular, BiocParallel, rlang, ggbeeswarm, viridis, Rtsne, RColorBrewer, RcppML, uwot, pheatmap, ggrepel
 - **Install:** `BiocManager::install("scater")`
 
 ## When to Use

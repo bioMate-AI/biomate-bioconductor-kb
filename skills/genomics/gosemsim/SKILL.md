@@ -13,8 +13,8 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.38.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Imports:** AnnotationDbi, DBI, digest, GO.db, rlang, yulab.utils
+- **Version:** 2.40.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** AnnotationDbi, DBI, digest, GO.db, Rcpp, rlang, yulab.utils
 - **Install:** `BiocManager::install("GOSemSim")`
 
 ## When to Use

@@ -11,9 +11,9 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.26.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.28.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** SingleCellExperiment
-- **Imports:** igraph, Matrix, BiocGenerics, BiocParallel, BiocNeighbors, BiocSingular, S4Vectors, SummarizedExperiment, scran, scater, scuttle, bluster, DelayedArray, xgboost, MASS, IRanges, GenomicRanges, GenomeInfoDb, Rsamtools, rtracklayer
+- **Imports:** igraph, Matrix, BiocGenerics, BiocParallel, BiocNeighbors, BiocSingular, rlang, S4Vectors, SummarizedExperiment, scater, scrapper, bluster, DelayedArray, xgboost, MASS, IRanges, GenomicRanges, GenomeInfoDb, Rsamtools, rtracklayer
 - **Install:** `BiocManager::install("scDblFinder")`
 
 ## When to Use

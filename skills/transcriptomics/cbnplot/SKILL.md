@@ -7,6 +7,14 @@ user-invocable: false
 
 # CBNplot
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** ggplot2, magrittr, graphite, ggraph, igraph, bnlearn, patchwork, org.Hs.eg.db, clusterProfiler, enrichplot, reshape2, ggforce, dplyr, tidyr, stringr, depmap, ExperimentHub, Rmpfr, graphlayouts, BiocFileCache, ggdist, purrr, pvclust, rlang
+- **Install:** `BiocManager::install("CBNplot")`
+
 ## Workflows
 
 ### Standard Workflow

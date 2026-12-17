@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 3.60.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 3.62.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** mgcv, genefilter, BiocParallel
 - **Imports:** matrixStats, limma, edgeR
 - **System requirements:** URL

@@ -7,6 +7,13 @@ user-invocable: false
 
 # gdsfmt
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.50.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Install:** `BiocManager::install("gdsfmt")`
+
 ## When to Use
 - Storing and managing large-scale array-oriented datasets that are much larger than available random-access memory using `createfn.gds`.
 - Writing and compressing low-bit integer data (e.g., 2-bit integers for genotypes) using `add.gdsn` with `storage="bit2"`.

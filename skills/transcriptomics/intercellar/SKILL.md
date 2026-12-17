@@ -7,6 +7,14 @@ user-invocable: false
 
 # InterCellar
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 2.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** config, golem, shiny, DT, shinydashboard, shinyFiles, shinycssloaders, data.table, fs, dplyr, tidyr, circlize, colourpicker, dendextend, factoextra, ggplot2, plotly, plyr, shinyFeedback, shinyalert, tibble, umap, visNetwork, wordcloud2, readxl, htmlwidgets, colorspace, signal, scales, htmltools, ComplexHeatmap, biomaRt, rlang, fmsb, igraph
+- **Install:** `BiocManager::install("InterCellar")`
+
 ## Workflows
 
 ### Standard Workflow

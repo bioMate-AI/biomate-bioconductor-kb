@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.54.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.56.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** S4Vectors, IRanges, Seqinfo, GenomicRanges, foreach, iterators, locfit
 - **Imports:** matrixStats, limma, doRNG, BiocGenerics, GenomicFeatures, AnnotationDbi
 - **Install:** `BiocManager::install("bumphunter")`

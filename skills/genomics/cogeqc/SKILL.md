@@ -7,6 +7,14 @@ user-invocable: false
 
 # cogeqc
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** reshape2, ggplot2, scales, ggtree, patchwork, igraph, rlang, ggbeeswarm, jsonlite, Biostrings
+- **Install:** `BiocManager::install("cogeqc")`
+
 ## Workflows
 
 ### Standard Workflow

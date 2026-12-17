@@ -7,6 +7,15 @@ user-invocable: false
 
 # DExMA
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** DExMAdata
+- **Imports:** Biobase, GEOquery, impute, limma, pheatmap, plyr, scales, snpStats, sva, swamp, bnstruct, RColorBrewer
+- **Install:** `BiocManager::install("DExMA")`
+
 ## Workflows
 
 ### Standard Workflow

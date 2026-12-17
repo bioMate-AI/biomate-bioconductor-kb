@@ -7,6 +7,15 @@ user-invocable: false
 
 # sccomp
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 2.6.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** instantiate
+- **Imports:** boot, scales, lifecycle, rlang, tidyselect, magrittr, crayon, cli, fansi, dplyr, tidyr, purrr, tibble, ggplot2, ggrepel, ggside, patchwork, forcats, readr, stringr, glue, SingleCellExperiment, posterior
+- **Install:** `BiocManager::install("sccomp")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -17,7 +17,7 @@ Methods for single-cell RNA-seq: pooling-based normalisation, high-variable gene
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.40.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.42.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** SingleCellExperiment, scuttle
 - **Imports:** SummarizedExperiment, S4Vectors, BiocGenerics, BiocParallel, Rcpp, Matrix, edgeR, limma, igraph, statmod, MatrixGenerics, S4Arrays, DelayedArray, BiocSingular, bluster, metapod, dqrng, beachmat
 - **System requirements:** C++11

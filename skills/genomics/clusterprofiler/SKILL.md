@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 4.20.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 4.22.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** aisdk, AnnotationDbi, dplyr, enrichit, enrichplot, ggplot2, GO.db, GOSemSim, gson, httr, igraph, jsonlite, magrittr, plyr, qvalue, rlang, tidyr, yulab.utils
 - **Install:** `BiocManager::install("clusterProfiler")`
 

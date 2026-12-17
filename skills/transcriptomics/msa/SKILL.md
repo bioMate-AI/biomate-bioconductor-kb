@@ -11,8 +11,8 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.44.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** Biostrings
+- **Version:** 1.46.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Biostrings, MultipleAlignment
 - **Imports:** Rcpp, BiocGenerics, IRanges, S4Vectors
 - **System requirements:** GNU make
 - **Install:** `BiocManager::install("msa")`

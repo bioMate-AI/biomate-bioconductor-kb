@@ -7,6 +7,14 @@ user-invocable: false
 
 # Statial
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** BiocParallel, RhpcBLASctl, spatstat.geom, data.table, dplyr, tidyr, SingleCellExperiment, tibble, stringr, ggplot2, SummarizedExperiment, ranger, limma, SpatialExperiment, edgeR, spicyR, Rcpp
+- **Install:** `BiocManager::install("Statial")`
+
 ## Workflows
 
 ### Standard Workflow

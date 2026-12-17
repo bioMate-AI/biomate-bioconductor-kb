@@ -13,7 +13,7 @@ Provides basic utility functions for performing single-cell analyses, focusing o
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.22.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.24.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** SingleCellExperiment
 - **Imports:** Matrix, Rcpp, BiocGenerics, S4Vectors, BiocParallel, GenomicRanges, SummarizedExperiment, S4Arrays, MatrixGenerics, SparseArray, DelayedArray, beachmat
 - **System requirements:** C++17

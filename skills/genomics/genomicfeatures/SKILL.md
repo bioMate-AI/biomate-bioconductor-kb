@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.64.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.66.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, S4Vectors, IRanges, Seqinfo, GenomicRanges, AnnotationDbi
 - **Imports:** DBI, XVector, Biostrings, rtracklayer
 - **Install:** `BiocManager::install("GenomicFeatures")`

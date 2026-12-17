@@ -7,6 +7,14 @@ user-invocable: false
 
 # COTAN
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 2.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Matrix, ggplot2, ggrepel, ggdist, ggthemes, parallelly, tibble, tidyr, dplyr, BiocSingular, parallelDist, ComplexHeatmap, BiocStyle, circlize, scales, RColorBrewer, rlang, Rfast, stringr, Seurat, dendextend, zeallot, conflicted, assertthat, R.utils, withr, SummarizedExperiment, SingleCellExperiment, proxy, RSpectra, GEOquery
+- **Install:** `BiocManager::install("COTAN")`
+
 ## Workflows
 
 ### Standard Workflow

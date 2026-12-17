@@ -7,6 +7,14 @@ user-invocable: false
 
 # HiCExperiment
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.13.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** InteractionSet, strawr, Seqinfo, GenomicRanges, IRanges, S4Vectors, BiocGenerics, BiocIO, BiocParallel, rhdf5, Matrix, vroom, dplyr
+- **Install:** `BiocManager::install("HiCExperiment")`
+
 ## Workflows
 
 ### Standard Workflow

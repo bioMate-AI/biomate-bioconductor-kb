@@ -13,8 +13,8 @@ Reactome is a free, open-source, curated and peer-reviewed pathway database. The
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.56.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Imports:** AnnotationDbi, enrichplot, enrichit, ggplot2, ggraph, reactome.db, igraph, graphite, gson, yulab.utils
+- **Version:** 2.0.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** AnnotationDbi, enrichplot, enrichit, ggplot2, ggraph, reactome.db, igraph, graphite, gson, Matrix, yulab.utils
 - **Install:** `BiocManager::install("ReactomePA")`
 
 ## When to Use

@@ -7,6 +7,15 @@ user-invocable: false
 
 # crisprScore
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** crisprScoreData
+- **Imports:** BiocGenerics, Biostrings, IRanges, randomForest, reticulate, stringr, XVector
+- **Install:** `BiocManager::install("crisprScore")`
+
 ## Workflows
 
 ### Standard Workflow

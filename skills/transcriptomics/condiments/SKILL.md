@@ -7,6 +7,14 @@ user-invocable: false
 
 # condiments
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** slingshot, mgcv, RANN, SingleCellExperiment, SummarizedExperiment, magrittr, dplyr, Ecume, pbapply, matrixStats, BiocParallel, TrajectoryUtils, igraph, distinct
+- **Install:** `BiocManager::install("condiments")`
+
 ## Workflows
 
 ### Standard Workflow

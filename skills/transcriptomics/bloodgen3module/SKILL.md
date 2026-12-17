@@ -7,6 +7,14 @@ user-invocable: false
 
 # BloodGen3Module
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** SummarizedExperiment, ExperimentHub, circlize, testthat, ComplexHeatmap, ggplot2, matrixStats, gtools, reshape2, preprocessCore, randomcoloR, V8, limma
+- **Install:** `BiocManager::install("BloodGen3Module")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -7,6 +7,14 @@ user-invocable: false
 
 # ptairMS
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Biobase, bit64, chron, data.table, doParallel, DT, enviPat, foreach, ggplot2, ggpubr, gridExtra, Hmisc, minpack.lm, MSnbase, plotly, rhdf5, rlang, Rcpp, shiny, shinyscreenshot, signal, scales
+- **Install:** `BiocManager::install("ptairMS")`
+
 ## Workflows
 
 ### Standard Workflow

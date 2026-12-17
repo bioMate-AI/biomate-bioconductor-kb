@@ -7,6 +7,14 @@ user-invocable: false
 
 # crisprBase
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** BiocGenerics, Biostrings, GenomicRanges, IRanges, S4Vectors, stringr
+- **Install:** `BiocManager::install("crisprBase")`
+
 ## Workflows
 
 ### Standard Workflow

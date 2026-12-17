@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 4.54.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 4.56.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** BiocGenerics, abind, tiff, jpeg, png, locfit, fftwtools, htmltools, htmlwidgets, RCurl
 - **Install:** `BiocManager::install("EBImage")`
 

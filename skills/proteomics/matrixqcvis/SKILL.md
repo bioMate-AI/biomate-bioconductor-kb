@@ -7,6 +7,15 @@ user-invocable: false
 
 # MatrixQCvis
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** DT, SummarizedExperiment, plotly, shiny
+- **Imports:** ComplexHeatmap, dplyr, ExperimentHub, ggplot2, Hmisc, htmlwidgets, impute, imputeLCMD, limma, MASS, pcaMethods, proDA, rlang, rmarkdown, Rtsne, shinydashboard, shinyhelper, shinyjs, sva, tibble, tidyr, umap, UpSetR, vsn
+- **Install:** `BiocManager::install("MatrixQCvis")`
+
 ## Workflows
 
 ### Standard Workflow

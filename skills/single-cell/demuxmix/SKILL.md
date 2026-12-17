@@ -7,6 +7,14 @@ user-invocable: false
 
 # demuxmix
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** MASS, Matrix, ggplot2, gridExtra
+- **Install:** `BiocManager::install("demuxmix")`
+
 ## Workflows
 
 ### Standard Workflow

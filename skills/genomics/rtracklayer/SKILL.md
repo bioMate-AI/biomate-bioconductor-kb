@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.72.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.74.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** GenomicRanges
 - **Imports:** XML, BiocGenerics, S4Vectors, IRanges, XVector, Seqinfo, Biostrings, curl, httr, Rsamtools, GenomicAlignments, BiocIO, restfulr
 - **System requirements:** URL

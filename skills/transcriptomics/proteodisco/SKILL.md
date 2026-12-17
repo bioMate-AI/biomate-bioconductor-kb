@@ -7,6 +7,14 @@ user-invocable: false
 
 # ProteoDisco
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** BiocGenerics, BiocParallel, Biostrings, checkmate, cleaver, dplyr, GenomeInfoDb, GenomicFeatures, GenomicRanges, IRanges, ParallelLogger, plyr, rlang, S4Vectors, Seqinfo, tibble, tidyr, VariantAnnotation, XVector
+- **Install:** `BiocManager::install("ProteoDisco")`
+
 ## Workflows
 
 ### Standard Workflow

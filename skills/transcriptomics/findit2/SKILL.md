@@ -7,6 +7,15 @@ user-invocable: false
 
 # FindIT2
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** GenomicRanges
+- **Imports:** withr, BiocGenerics, Seqinfo, rtracklayer, S4Vectors, GenomicFeatures, dplyr, rlang, patchwork, ggplot2, BiocParallel, qvalue, stringr, ggrepel, tibble, tidyr, SummarizedExperiment, MultiAssayExperiment, IRanges, progress, purrr, glmnet
+- **Install:** `BiocManager::install("FindIT2")`
+
 ## Workflows
 
 ### Standard Workflow

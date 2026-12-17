@@ -11,8 +11,8 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.6.2 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Imports:** BiocGenerics, MatrixGenerics, S4Vectors, S4Arrays, HDF5Array, SparseArray, DelayedArray, IRanges, Biobase, SummarizedExperiment, GSEABase, Matrix, DelayedMatrixStats, BiocParallel, SingleCellExperiment, BiocSingular, SpatialExperiment, sparseMatrixStats, cli, memuse
+- **Version:** 3.0.10 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** BiocGenerics, MatrixGenerics, S4Vectors, S4Arrays, HDF5Array, rhdf5, SparseArray, DelayedArray, IRanges, Biobase, SummarizedExperiment, GSEABase, Matrix, DelayedMatrixStats, BiocParallel, SingleCellExperiment, SpatialExperiment, sparseMatrixStats, cli, memuse, AnnotationDbi, annotate
 - **Install:** `BiocManager::install("GSVA")`
 
 ## When to Use

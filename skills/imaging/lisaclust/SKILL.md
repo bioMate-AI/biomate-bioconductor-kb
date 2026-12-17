@@ -7,6 +7,14 @@ user-invocable: false
 
 # lisaClust
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Rcpp, ggplot2, deldir, polyclip, BiocParallel, RhpcBLASctl, spatstat.explore, spatstat.geom, BiocGenerics, S4Vectors, dplyr, SingleCellExperiment, SpatialExperiment, SummarizedExperiment, pheatmap, spatstat.random, lifecycle, rlang
+- **Install:** `BiocManager::install("lisaClust")`
+
 ## Workflows
 
 ### Standard Workflow

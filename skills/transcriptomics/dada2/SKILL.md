@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.40.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.42.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** Rcpp
 - **Imports:** Biostrings, ggplot2, reshape2, ShortRead, RcppParallel, IRanges, XVector, BiocGenerics
 - **System requirements:** GNU make

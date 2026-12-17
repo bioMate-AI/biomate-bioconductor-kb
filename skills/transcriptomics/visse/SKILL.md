@@ -7,6 +7,14 @@ user-invocable: false
 
 # vissE
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** igraph, plyr, ggplot2, scico, RColorBrewer, tm, ggwordcloud, GSEABase, reshape2, ggforce, msigdb, ggrepel, textstem, tidygraph, scales, ggraph
+- **Install:** `BiocManager::install("vissE")`
+
 ## Workflows
 
 ### Standard Workflow

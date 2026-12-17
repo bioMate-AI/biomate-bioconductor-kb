@@ -7,6 +7,14 @@ user-invocable: false
 
 # mastR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** AnnotationDbi, Biobase, dplyr, edgeR, ggplot2, ggpubr, GSEABase, limma, Matrix, msigdb, org.Hs.eg.db, patchwork, SeuratObject, SingleCellExperiment, SummarizedExperiment, tidyr
+- **Install:** `BiocManager::install("mastR")`
+
 ## Workflows
 
 ### Standard Workflow

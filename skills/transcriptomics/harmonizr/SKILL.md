@@ -7,6 +7,14 @@ user-invocable: false
 
 # HarmonizR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.12.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** doParallel, foreach, janitor, plyr, sva, seriation, limma, SummarizedExperiment
+- **Install:** `BiocManager::install("HarmonizR")`
+
 ## Workflows
 
 ### Standard Workflow

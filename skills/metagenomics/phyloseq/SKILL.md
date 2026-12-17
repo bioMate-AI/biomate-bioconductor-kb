@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.56.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.58.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** ade4, ape, Biobase, BiocGenerics, biomformat, Biostrings, cluster, data.table, foreach, ggplot2, igraph, multtest, plyr, reshape2, scales, vegan
 - **Install:** `BiocManager::install("phyloseq")`
 

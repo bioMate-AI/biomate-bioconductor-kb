@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.20.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** SingleCellExperiment, S4Vectors, Biostrings
 - **Imports:** BiocGenerics, ape, rlang, dplyr, SummarizedExperiment, BiocParallel, IRanges, treeio
 - **System requirements:** URL

@@ -7,6 +7,14 @@ user-invocable: false
 
 # standR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** dplyr, SpatialExperiment, SummarizedExperiment, SingleCellExperiment, edgeR, rlang, rjson, readr, tibble, ggplot2, tidyr, ruv, limma, patchwork, S4Vectors, Biobase, BiocGenerics, ggalluvial, mclustcomp, RUVSeq
+- **Install:** `BiocManager::install("standR")`
+
 ## Workflows
 
 ### Standard Workflow

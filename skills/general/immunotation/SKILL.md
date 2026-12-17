@@ -7,6 +7,14 @@ user-invocable: false
 
 # immunotation
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.21.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** stringr, ontologyIndex, curl, ggplot2, readr, rvest, tidyr, xml2, maps, rlang
+- **Install:** `BiocManager::install("immunotation")`
+
 ## Workflows
 
 ### Standard Workflow

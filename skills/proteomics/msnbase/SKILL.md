@@ -17,9 +17,9 @@ Infrastructure for mass spectrometry data handling in R: reading mzML/mzXML/mzDa
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.37.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** BiocGenerics, Biobase, mzR, S4Vectors, ProtGenerics
-- **Imports:** MsCoreUtils, PSMatch, BiocParallel, IRanges, plyr, vsn, affy, impute, pcaMethods, MALDIquant, mzID, digest, lattice, ggplot2, scales, MASS, Rcpp
+- **Version:** 2.40.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** mzR, Biobase, S4Vectors
+- **Imports:** MsCoreUtils, BiocGenerics, ProtGenerics, PSMatch, PTMods, BiocParallel, IRanges, plyr, vsn, affy, impute, pcaMethods, MALDIquant, mzID, digest, lattice, ggplot2, scales, MASS, Rcpp
 - **Install:** `BiocManager::install("MSnbase")`
 
 ## When to Use

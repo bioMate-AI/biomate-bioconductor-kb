@@ -5,6 +5,15 @@ when_to_use: Use when: Interpreting RNA-seq experiments by connecting results to
 user-invocable: false
 ---
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** SummarizedExperiment
+- **Imports:** ComplexHeatmap, ggplot2, S4Vectors, Biobase, ggpubr, dplyr, plotly, BiocFileCache, flextable, irlba
+- **Install:** `BiocManager::install("GenomicSuperSignature")`
+
 ## Workflows
 
 ### Standard Workflow

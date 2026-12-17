@@ -7,6 +7,14 @@ user-invocable: false
 
 # DESpace
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 2.6.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** edgeR, limma, dplyr, Matrix, SpatialExperiment, ggplot2, SummarizedExperiment, S4Vectors, BiocGenerics, data.table, assertthat, terra, sf, spatstat.explore, spatstat.geom, ggforce, ggnewscale, patchwork, BiocParallel, scales, scuttle
+- **Install:** `BiocManager::install("DESpace")`
+
 ## Workflows
 
 ### Standard Workflow

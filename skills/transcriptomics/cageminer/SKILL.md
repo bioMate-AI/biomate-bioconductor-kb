@@ -7,6 +7,14 @@ user-invocable: false
 
 # cageminer
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** ggplot2, rlang, ggbio, ggtext, GenomeInfoDb, GenomicRanges, IRanges, reshape2, BioNERO
+- **Install:** `BiocManager::install("cageminer")`
+
 ## Workflows
 
 ### Standard Workflow

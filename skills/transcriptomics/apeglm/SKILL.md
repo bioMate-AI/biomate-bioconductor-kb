@@ -11,8 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.34.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** SummarizedExperiment, GenomicRanges, Rcpp
+- **Version:** 1.36.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** emdbook, SummarizedExperiment, GenomicRanges, Rcpp
 - **System requirements:** URL
 - **Install:** `BiocManager::install("apeglm")`
@@ -44,7 +43,8 @@ user-invocable: false
 - **method**: The estimation method to use, such as `"nbinomR"`, `"nbinomCR"`, `"nbinomC"`, `"betabinCR"`, `"betabinC"`, or `"general"`.
 
 ## Best Practices
-- **Use Integrated Wrappers**: For standard RNA-seq workflows, call `lfcShrink(dds, coef=2, type="apeglm")` from the `DESeq2` package to automatically handle scaling and parameter setup.
+- **Prefer `ashr` for the default DESeq2 shrinkage path**: `apeglm` is an excellent shrinkage estimator, but when it is invoked through `DESeq2::lfcShrink()` it (like `type="normal"`) can **silently flip the log2FC sign** for genes that underwent outlier replacement — triggered only at n≥7 replicates/group (DESeq2 issue #136, fixed upstream 2026-11-28). For routine bulk RNA-seq shrinkage use `lfcShrink(dds, type="ashr")`, which is immune and also accepts a `contrast=`. Reserve `apeglm` for runs with no outlier replacement (`minReplicatesForReplace=Inf`) or n<7/group, or for its false-sign-rate (s-value) machinery. See [thelovelab/DESeq2#136](https://github.com/thelovelab/DESeq2/issues/136).
+- **Use Integrated Wrappers**: When apeglm is appropriate, call `lfcShrink(dds, coef=2, type="apeglm")` from the `DESeq2` package to automatically handle scaling and parameter setup.
 - **Select Fast C++ Methods**: Use `method="nbinomCR"` (which calculates posterior standard deviations) or `method="nbinomC"` (which returns only MAP coefficients) to achieve 10x to 100x speedups over the default `"general"` method.
 - **Scale Thresholds Correctly**: When specifying a custom `threshold` in `apeglm`, multiply your log2-scale threshold by `log(2)` to convert it to the natural log scale required by the function.
 - **Iterative Beta-Binomial Fitting**: When modeling ratios of counts, perform iterative estimation of MLE coefficients and beta-binomial dispersions using `bbEstDisp`.
@@ -53,9 +53,11 @@ user-invocable: false
 - **Mismatched Coefficient Scales**: Comparing raw `apeglm` output directly to log2 fold changes; fix this by multiplying the `apeglm` MAP estimates by `log2(exp(1))` to convert them from the natural log scale to the log2 scale.
 - **Slow Execution on Large Datasets**: Using the default `"general"` method on large count matrices; fix this by setting `method="nbinomCR"` or `method="nbinomC"` for negative binomial data.
 - **Line Search Failures**: Encountering line search routine failures during beta-binomial dispersion estimation; fix this by ensuring your initial dispersion estimates and input counts are properly filtered and bounded.
+- **Sign flip on outlier-replaced genes (DESeq2 #136)**: via `DESeq2::lfcShrink(type="apeglm")`, genes that underwent Cook's-distance outlier replacement can have their shrunken log2FC sign reversed when n≥7 replicates/group (apeglm refits on original counts while using dispersions from the replaced counts). Fixed upstream 2026-11-28 (`useReplaced=` on Bioc ≥3.24). On any container, the robust fix is to switch to `type="ashr"`, or disable replacement with `DESeq(..., minReplicatesForReplace=Inf)`.
 
 ## Alternatives
-- **DESeq2 (normal method)**: Provides the original normal-prior-based shrinkage estimator via `lfcShrink(type="normal")`.
+- **ashr (adaptive shrinkage, Stephens 2016)**: `lfcShrink(type="ashr")` — the preferred default for DESeq2 shrinkage. It shrinks the already-cleaned Wald estimate, is immune to the outlier-replacement sign flip (DESeq2 #136), and accepts a `contrast=`.
+- **DESeq2 (normal method)**: Provides the original normal-prior-based shrinkage estimator via `lfcShrink(type="normal")` (note: shares the #136 sign-flip risk with apeglm).
 - **edgeR**: Can be used as an alternative framework to estimate size factors and dispersions prior to shrinkage.
 - **zinbwave**: Useful in combination with `apeglm` to model zero-inflated negative binomial data by estimating and down-weighting excess zero components.
 

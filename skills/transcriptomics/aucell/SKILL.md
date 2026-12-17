@@ -11,8 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.34.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** DelayedMatrixStats, data.table, GSEABase, Matrix, mixtools, R.utils, SummarizedExperiment, BiocGenerics
+- **Version:** 1.36.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** DelayedArray, DelayedMatrixStats, data.table, GSEABase, Matrix, mixtools, R.utils, SummarizedExperiment, BiocGenerics
 - **Install:** `BiocManager::install("AUCell")`
 

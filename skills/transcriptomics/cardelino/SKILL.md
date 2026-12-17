@@ -7,6 +7,14 @@ user-invocable: false
 
 # cardelino
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** combinat, GenomeInfoDb, GenomicRanges, ggplot2, ggtree, Matrix, matrixStats, pheatmap, snpStats, S4Vectors, VariantAnnotation, vcfR
+- **Install:** `BiocManager::install("cardelino")`
+
 ## Workflows
 
 ### Standard Workflow

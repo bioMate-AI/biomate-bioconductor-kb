@@ -24,7 +24,7 @@ skills/  (200 packages · 12 domains)                  ⭐ = rising star
 
 A package that supports multiple analyses lists each as a `### ` recipe under a **`## Workflows`** section (e.g. DESeq2 → standard / multi-factor / LRT; crisprscore → on-target / off-target / indel scoring). The most-used 100 cover ~56% of Bioconductor analysis-package download volume; the rising-star 100 surface newly-important methods before they reach the top by volume. Beyond this 200-package sample, the full BioMate KB has runnable workflows for **1,818** Bioconductor packages — **~87% of analysis-package download volume** — available via [BioMate Cloud](https://biomate.ai).
 
-**Bioconductor version:** these skills are grounded against **Bioconductor 3.21** (pinned explicitly — `release` is a moving pointer that drops packages as it advances, e.g. several rising stars dropped out of 3.23). The pinned version is recorded in `MANIFEST.json` (`bioconductor_version`); re-fetch a different snapshot with `BIOC_VERSION=… python3 extraction/fetch_authoritative_sources.py`.
+**Bioconductor version:** the current Bioconductor release is **3.24** (released 2026-11-25, R 4.6) — recorded in `MANIFEST.json` (`bioconductor_version`). The download **ranking** (`bioc_pkg_scores.tab`) was refreshed from the live Bioconductor stats on **2026-12-16**. The 200 per-package **Dependencies & Environment** blocks (Version · Depends · Imports) were **re-grounded to Bioconductor 3.24** (`MANIFEST.json` → `grounding_version` = `3.24`) from the live release VIEWS manifests fetched **2026-12-17** (`https://bioconductor.org/packages/3.24/bioc/VIEWS` + the `/data/annotation` and `/data/experiment` VIEWS). 196 packages resolved to their live 3.24 version/dependencies; 4 deprecated/removed packages (LinTInd, supersigs, granulator, SGCP) carry an explicit "not present in 3.24" note rather than a fabricated version. The DESeq2 and apeglm `lfcShrink` ashr guidance (DESeq2 #136) is intact. Pin a different snapshot with `BIOC_VERSION=… python3 extraction/fetch_authoritative_sources.py`. (`release` is a moving pointer that drops packages as it advances, so the KB records an explicit version rather than tracking `release`.)
 
 ## Full package list
 
@@ -145,7 +145,7 @@ Each `SKILL.md` is a self-contained Claude Code skill file — Claude discovers 
 
 Packages are ordered by Bioconductor's official monthly download score:
 - Source: <https://bioconductor.org/packages/stats/bioc/bioc_pkg_scores.tab>
-- Snapshot taken: 2026-05-21
+- Snapshot taken: 2026-12-16 (3,213 packages; previous snapshot 2026-05-21)
 - Top 100 by download score + 100 analysis rising stars = 200 packages, together **~57% of Bioconductor analysis-package download volume**
 
 Because the ranking is by download volume, the bundle includes both **analysis tools** (DESeq2, edgeR, limma, fgsea, …) and the **core data-structure, I/O, and annotation packages** that nearly every analysis depends on (GenomicRanges, Biostrings, SingleCellExperiment, AnnotationHub, …) — the latter rank highly precisely because they are imported everywhere. Both are useful to an agent: the analysis packages teach *how to analyze*, the foundational ones *how to represent and load* the data.
@@ -197,8 +197,12 @@ The extraction code (`extraction/extract_skill.py`) is intentionally minimal (~3
 
 ## Versioning
 
-**v2.0.0** (2026-06-15) — full history in **[CHANGELOG.md](CHANGELOG.md)**. Skills are pinned to
-**Bioconductor 3.21** (recorded in `MANIFEST.json`).
+**v3.0.0** (2026-12-17) — full history in **[CHANGELOG.md](CHANGELOG.md)**. The 200 per-package
+Dependencies & Environment blocks were **re-grounded to Bioconductor 3.24** from the live release
+VIEWS manifests (`grounding_version` advanced **3.23 → 3.24**): every Version line set to its 3.24
+version and Depends/Imports refreshed to match. Builds on v2.1.0 (ranking refreshed to the live
+2026-12-16 snapshot; DESeq2 `lfcShrink` sign-flip guidance fixed to prefer `type="ashr"`, DESeq2 #136,
+retained intact).
 
 Since v1.0.0: coverage doubled to **200 packages** (added the top 100 rising stars), per-package
 `## Workflows` recipes, and a full package table + coverage charts.

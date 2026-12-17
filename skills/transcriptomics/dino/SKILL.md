@@ -7,6 +7,14 @@ user-invocable: false
 
 # Dino
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** BiocParallel, BiocSingular, SummarizedExperiment, SingleCellExperiment, S4Vectors, Matrix, Seurat, matrixStats, scran
+- **Install:** `BiocManager::install("Dino")`
+
 ## Workflows
 
 ### Standard Workflow

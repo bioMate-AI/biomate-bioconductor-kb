@@ -11,9 +11,9 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.48.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** BiocGenerics, S4Vectors, IRanges, Seqinfo, GenomicRanges, SummarizedExperiment, Biostrings, Rsamtools
-- **Imports:** BiocGenerics, S4Vectors, IRanges, GenomicRanges, Biostrings, Rsamtools, BiocParallel, cigarillo
+- **Version:** 1.50.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** BiocGenerics, S4Vectors, IRanges, Seqinfo, GenomicRanges, Biostrings, Rsamtools
+- **Imports:** BiocParallel, cigarillo
 - **Install:** `BiocManager::install("GenomicAlignments")`
 
 ## When to Use

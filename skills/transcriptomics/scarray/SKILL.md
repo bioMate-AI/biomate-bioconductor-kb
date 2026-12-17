@@ -7,6 +7,15 @@ user-invocable: false
 
 # scarray
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** gdsfmt, DelayedArray
+- **Imports:** S4Vectors, Matrix, SparseArray, BiocParallel, DelayedMatrixStats, SummarizedExperiment, SingleCellExperiment, BiocSingular
+- **Install:** `BiocManager::install("SCArray")`
+
 ## Workflows
 
 ### Standard Workflow

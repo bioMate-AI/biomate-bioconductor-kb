@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 3.2.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 3.4.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, AnnotationHub, BiocFileCache
 - **Imports:** S4Vectors, BiocManager, rappdirs
 - **Install:** `BiocManager::install("ExperimentHub")`

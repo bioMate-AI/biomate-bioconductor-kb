@@ -7,6 +7,15 @@ user-invocable: false
 
 # PhIPData
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** SummarizedExperiment
+- **Imports:** BiocFileCache, BiocGenerics, GenomicRanges, IRanges, S4Vectors, edgeR, cli
+- **Install:** `BiocManager::install("PhIPData")`
+
 ## Workflows
 
 ### Standard Workflow

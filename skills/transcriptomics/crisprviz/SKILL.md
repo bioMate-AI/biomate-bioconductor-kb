@@ -7,6 +7,15 @@ user-invocable: false
 
 # crisprViz
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** crisprBase, crisprDesign
+- **Imports:** BiocGenerics, Biostrings, BSgenome, Seqinfo, GenomicFeatures, GenomicRanges, Gviz, IRanges, S4Vectors, txdbmaker
+- **Install:** `BiocManager::install("crisprViz")`
+
 ## Workflows
 
 ### Standard Workflow

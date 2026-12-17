@@ -7,6 +7,13 @@ user-invocable: false
 
 # seqLogo
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.80.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Install:** `BiocManager::install("seqLogo")`
+
 ## When to Use
 - Visualizing sequence logos for DNA sequence alignments using `seqLogo()`.
 - Representing position weight matrices (PWM) and their information content profiles using `makePWM()`.

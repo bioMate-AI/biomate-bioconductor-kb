@@ -7,6 +7,14 @@ user-invocable: false
 
 # TDbasedUFEadv
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** TDbasedUFE, Biobase, GenomicRanges, rTensor, hash, shiny
+- **Install:** `BiocManager::install("TDbasedUFEadv")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -13,8 +13,7 @@ Current version only works in 'merge' mode: A single table of gene summarization
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.40.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Imports:** GeneExpression, ImmunoOncology, Preprocessing, RNASeq, Software, Transcription
+- **Version:** 1.42.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Install:** `BiocManager::install("tximport")`
 
 ## When to Use

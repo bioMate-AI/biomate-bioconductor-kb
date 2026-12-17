@@ -7,6 +7,15 @@ user-invocable: false
 
 # RiboDiPA
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Rsamtools, GenomicFeatures, GenomicAlignments
+- **Imports:** Rcpp, data.table, elitism, S4Vectors, IRanges, GenomicRanges, matrixStats, reldist, doParallel, foreach, qvalue, DESeq2, ggplot2, BiocFileCache, BiocGenerics, txdbmaker
+- **Install:** `BiocManager::install("RiboDiPA")`
+
 ## Workflows
 
 ### Standard Workflow

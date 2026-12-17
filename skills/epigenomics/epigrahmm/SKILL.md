@@ -7,6 +7,14 @@ user-invocable: false
 
 # epigraHMM
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Rcpp, magrittr, data.table, SummarizedExperiment, Seqinfo, GenomicRanges, rtracklayer, IRanges, Rsamtools, csaw, S4Vectors, limma, Rhdf5lib, rhdf5, Matrix, MASS, scales, ggpubr, ggplot2, GreyListChIP, pheatmap
+- **Install:** `BiocManager::install("epigraHMM")`
+
 ## Workflows
 
 ### Differential Peak Calling

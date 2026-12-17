@@ -11,9 +11,9 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.22.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.24.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** MultiAssayExperiment
-- **Imports:** S4Vectors, IRanges, SummarizedExperiment, BiocGenerics, ProtGenerics, AnnotationFilter, lazyeval, Biobase, MsCoreUtils, igraph, plotly, tidyr, tidyselect, reshape2
+- **Imports:** S4Vectors, IRanges, SummarizedExperiment, BiocGenerics, ProtGenerics, AnnotationFilter, lazyeval, Biobase, MsCoreUtils, igraph, plotly, tidyr, dplyr, tidyselect, reshape2
 - **Install:** `BiocManager::install("QFeatures")`
 
 ## When to Use

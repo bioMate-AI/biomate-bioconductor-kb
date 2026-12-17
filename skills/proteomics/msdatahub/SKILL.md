@@ -7,6 +7,14 @@ user-invocable: false
 
 # MsDataHub
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** ExperimentHub
+- **Install:** `BiocManager::install("MsDataHub")`
+
 ## Workflows
 
 ### Standard Workflow

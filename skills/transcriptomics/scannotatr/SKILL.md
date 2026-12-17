@@ -7,6 +7,15 @@ user-invocable: false
 
 # scannotatr
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Seurat, SingleCellExperiment, SummarizedExperiment
+- **Imports:** dplyr, ggplot2, caret, ROCR, pROC, data.tree, e1071, ape, kernlab, AnnotationHub
+- **Install:** `BiocManager::install("scAnnotatR")`
+
 ## Workflows
 
 ### Train Basic Classifier

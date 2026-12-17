@@ -7,6 +7,14 @@ user-invocable: false
 
 # omicsViewer
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** htmltools, shinydashboard, survminer, survival, fastmatch, reshape2, stringr, beeswarm, DT, shiny, shinythemes, shinyWidgets, plotly, networkD3, httr, matrixStats, RColorBrewer, Biobase, fgsea, openxlsx, psych, shinybusy, ggseqlogo, htmlwidgets, shinyjs, curl, flatxml, ggplot2, S4Vectors, SummarizedExperiment, RSQLite, Matrix, shinycssloaders, ROCR, drc
+- **Install:** `BiocManager::install("omicsViewer")`
+
 ## Workflows
 
 ### Standard Workflow

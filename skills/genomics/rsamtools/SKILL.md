@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.28.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.30.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** Seqinfo, GenomicRanges, Biostrings
 - **Imports:** BiocGenerics, S4Vectors, IRanges, XVector, bitops, BiocParallel
 - **System requirements:** GNU make

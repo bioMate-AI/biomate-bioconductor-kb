@@ -7,6 +7,15 @@ user-invocable: false
 
 # BindingSiteFinder
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 2.12.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** GenomicRanges
+- **Imports:** tidyr, tibble, plyr, matrixStats, ggplot2, rtracklayer, S4Vectors, ggforce, GenomeInfoDb, ComplexHeatmap, RColorBrewer, lifecycle, rlang, forcats, dplyr, GenomicFeatures, IRanges, kableExtra, ggdist
+- **Install:** `BiocManager::install("BindingSiteFinder")`
+
 ## Workflows
 
 ### Standard Workflow

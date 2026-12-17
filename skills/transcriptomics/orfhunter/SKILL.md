@@ -7,6 +7,15 @@ user-invocable: false
 
 # ORFhunteR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Biostrings, rtracklayer, Peptides
+- **Imports:** Rcpp, BSgenome.Hsapiens.UCSC.hg38, data.table, stringr, randomForest, xfun
+- **Install:** `BiocManager::install("ORFhunteR")`
+
 ## Workflows
 
 ### Predict And Annotate Orfs

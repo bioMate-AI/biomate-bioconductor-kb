@@ -11,8 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.8.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** httr2, jsonlite, filelock, rappdirs
+- **Version:** 1.10.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** httr2, jsonlite, filelock, rappdirs
 - **Install:** `BiocManager::install("gypsum")`
 

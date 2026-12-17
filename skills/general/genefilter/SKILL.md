@@ -11,8 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.94.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** AnnotationDbi, annotate, Biobase, survival
+- **Version:** 1.96.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** MatrixGenerics, AnnotationDbi, annotate, Biobase, survival
 - **System requirements:** URL
 - **Install:** `BiocManager::install("genefilter")`

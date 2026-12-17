@@ -7,6 +7,14 @@ user-invocable: false
 
 # faers
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.10.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** BiocParallel, brio, cli, curl, data.table, httr2, MCMCpack, openEBGM, rlang, rvest, vroom, xml2
+- **Install:** `BiocManager::install("faers")`
+
 ## Workflows
 
 ### Standard Workflow

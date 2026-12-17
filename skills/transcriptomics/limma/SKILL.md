@@ -17,7 +17,7 @@ Linear models for microarray and RNA-seq data. Enables any experimental design e
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 3.68.3 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 4.0.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** statmod
 - **Install:** `BiocManager::install("limma")`
 

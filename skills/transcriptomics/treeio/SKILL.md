@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.36.1 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.38.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** ape, dplyr, jsonlite, magrittr, rlang, tibble, tidytree, yulab.utils
 - **Install:** `BiocManager::install("treeio")`
 

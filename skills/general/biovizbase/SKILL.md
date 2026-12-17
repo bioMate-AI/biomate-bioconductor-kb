@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.60.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.62.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** scales, Hmisc, RColorBrewer, dichromat, BiocGenerics, S4Vectors, IRanges, Seqinfo, GenomeInfoDb, GenomicRanges, SummarizedExperiment, Biostrings, Rsamtools, GenomicAlignments, GenomicFeatures, AnnotationDbi, VariantAnnotation, ensembldb, AnnotationFilter, rlang
 - **System requirements:** URL
 - **Install:** `BiocManager::install("biovizBase")`

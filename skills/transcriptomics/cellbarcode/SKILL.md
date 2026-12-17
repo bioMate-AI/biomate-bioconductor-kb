@@ -7,6 +7,14 @@ user-invocable: false
 
 # CellBarcode
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Rcpp, data.table, plyr, ggplot2, stringr, magrittr, ShortRead, Biostrings, egg, Ckmeans.1d.dp, S4Vectors, seqinr, Rsamtools
+- **Install:** `BiocManager::install("CellBarcode")`
+
 ## Workflows
 
 ### Standard Workflow
