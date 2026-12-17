@@ -7,6 +7,15 @@ user-invocable: false
 
 # NanoTube
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Biobase, ggplot2, limma
+- **Imports:** fgsea, reshape
+- **Install:** `BiocManager::install("NanoTube")`
+
 ## Workflows
 
 ### Standard Workflow

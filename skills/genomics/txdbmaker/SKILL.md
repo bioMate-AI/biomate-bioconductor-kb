@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.8.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.9.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, S4Vectors, Seqinfo, GenomicRanges, GenomicFeatures
 - **Imports:** httr, rjson, DBI, RSQLite, IRanges, UCSC.utils, GenomeInfoDb, AnnotationDbi, Biobase, BiocIO, rtracklayer, biomaRt
 - **Install:** `BiocManager::install("txdbmaker")`

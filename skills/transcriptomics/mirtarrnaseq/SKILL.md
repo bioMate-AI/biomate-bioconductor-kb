@@ -7,6 +7,15 @@ user-invocable: false
 
 # mirTarRnaSeq
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** ggplot2
+- **Imports:** purrr, MASS, pscl, assertthat, caTools, dplyr, pheatmap, reshape2, corrplot, data.table, R.utils, viridis
+- **Install:** `BiocManager::install("mirTarRnaSeq")`
+
 ## Workflows
 
 ### Mirna Mrna Correlation Multi Timepoint

@@ -13,7 +13,7 @@ Functions that are needed by many other packages or which replace R functions.
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.72.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.74.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics
 - **Install:** `BiocManager::install("Biobase")`
 

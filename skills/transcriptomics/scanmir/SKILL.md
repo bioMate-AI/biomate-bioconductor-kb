@@ -7,6 +7,14 @@ user-invocable: false
 
 # scanmir
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Biostrings, pwalign, GenomicRanges, IRanges, data.table, BiocParallel, Seqinfo, S4Vectors, ggplot2, stringi, seqLogo, cowplot
+- **Install:** `BiocManager::install("scanMiR")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -7,6 +7,14 @@ user-invocable: false
 
 # SpotClean
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** dplyr, S4Vectors, SummarizedExperiment, SpatialExperiment, Matrix, rhdf5, ggplot2, readbitmap, rjson, tibble, viridis, RColorBrewer, Seurat, rlang
+- **Install:** `BiocManager::install("SpotClean")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -7,6 +7,14 @@ user-invocable: false
 
 # SimBu
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** basilisk, BiocParallel, data.table, dplyr, ggplot2, Matrix, phyloseq, proxyC, RColorBrewer, RCurl, reticulate, sparseMatrixStats, SummarizedExperiment, tidyr
+- **Install:** `BiocManager::install("SimBu")`
+
 ## Workflows
 
 ### Standard Workflow

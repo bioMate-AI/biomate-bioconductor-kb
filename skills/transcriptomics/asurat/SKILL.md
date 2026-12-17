@@ -7,6 +7,14 @@ user-invocable: false
 
 # ASURAT
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** SingleCellExperiment, SummarizedExperiment, S4Vectors, Rcpp, cluster, plot3D, ComplexHeatmap, circlize
+- **Install:** `BiocManager::install("ASURAT")`
+
 ## Workflows
 
 ### Standard Workflow

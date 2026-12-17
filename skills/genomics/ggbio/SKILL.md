@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.60.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.61.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, ggplot2
 - **Imports:** gridExtra, scales, reshape2, gtable, Hmisc, biovizBase, Biobase, S4Vectors, IRanges, Seqinfo, GenomeInfoDb, GenomicRanges, SummarizedExperiment, Biostrings, Rsamtools, GenomicAlignments, BSgenome, VariantAnnotation, rtracklayer, GenomicFeatures, OrganismDbi, ensembldb, AnnotationDbi, AnnotationFilter, rlang
 - **Install:** `BiocManager::install("ggbio")`

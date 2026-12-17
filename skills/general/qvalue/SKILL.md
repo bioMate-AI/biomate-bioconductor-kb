@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.44.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.46.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** ggplot2, reshape2
 - **Install:** `BiocManager::install("qvalue")`
 

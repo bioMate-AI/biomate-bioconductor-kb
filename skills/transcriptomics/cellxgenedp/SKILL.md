@@ -7,6 +7,15 @@ user-invocable: false
 
 # cellxgenedp
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** dplyr
+- **Imports:** httr, curl, cli, shiny, DT, rjsoncons
+- **Install:** `BiocManager::install("cellxgenedp")`
+
 ## Workflows
 
 ### Standard Workflow

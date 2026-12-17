@@ -12,7 +12,6 @@ user-invocable: false
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
 - **Version:** 1.36.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
-- **Depends:** SummarizedExperiment, GenomicRanges, Rcpp
 - **Imports:** emdbook, SummarizedExperiment, GenomicRanges, Rcpp
 - **System requirements:** URL
 - **Install:** `BiocManager::install("apeglm")`

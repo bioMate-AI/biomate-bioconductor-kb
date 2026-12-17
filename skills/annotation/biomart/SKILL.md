@@ -17,7 +17,7 @@ Query Ensembl BioMart databases to retrieve gene annotations, ID conversions, se
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.68.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.70.7 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** AnnotationDbi, BiocFileCache, curl, httr2, progress, stringr, xml2
 - **Install:** `BiocManager::install("biomaRt")`
 

@@ -7,6 +7,14 @@ user-invocable: false
 
 # drugTargetInteractions
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** RSQLite, UniProt.ws, biomaRt, ensembldb, BiocFileCache, rappdirs, AnnotationFilter, S4Vectors, httr2, readxl, jsonlite
+- **Install:** `BiocManager::install("drugTargetInteractions")`
+
 ## Workflows
 
 ### Standard Workflow

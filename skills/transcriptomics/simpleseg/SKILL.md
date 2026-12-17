@@ -7,6 +7,14 @@ user-invocable: false
 
 # simpleSeg
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** BiocParallel, EBImage, RhpcBLASctl, S4Vectors, SummarizedExperiment, cytomapper, Rcpp
+- **Install:** `BiocManager::install("simpleSeg")`
+
 ## Workflows
 
 ### Standard Workflow

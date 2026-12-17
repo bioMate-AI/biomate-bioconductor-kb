@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.80.1 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.82.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, S4Vectors, IRanges, XVector, Seqinfo
 - **Imports:** crayon
 - **Install:** `BiocManager::install("Biostrings")`

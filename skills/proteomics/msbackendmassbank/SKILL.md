@@ -7,6 +7,15 @@ user-invocable: false
 
 # MsBackendMassbank
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Spectra
+- **Imports:** BiocParallel, S4Vectors, IRanges, ProtGenerics, MsCoreUtils, DBI
+- **Install:** `BiocManager::install("MsBackendMassbank")`
+
 ## Workflows
 
 ### Standard Workflow

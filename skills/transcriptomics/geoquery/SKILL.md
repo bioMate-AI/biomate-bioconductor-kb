@@ -11,9 +11,9 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.80.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.82.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** Biobase
-- **Imports:** readr, xml2, dplyr, data.table, tidyr, magrittr, limma, curl, rentrez, R.utils, stringr, SummarizedExperiment, S4Vectors, rvest, httr2
+- **Imports:** readr, xml2, dplyr, data.table, tidyr, magrittr, curl, rentrez, R.utils, SummarizedExperiment, S4Vectors, httr2, jsonlite, rlang, BiocFileCache
 - **Install:** `BiocManager::install("GEOquery")`
 
 ## When to Use

@@ -7,6 +7,14 @@ user-invocable: false
 
 # treekoR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** tidyr, dplyr, data.table, ggiraph, ggplot2, hopach, ape, ggtree, patchwork, SingleCellExperiment, diffcyt, edgeR, lme4, multcomp
+- **Install:** `BiocManager::install("treekoR")`
+
 ## Workflows
 
 ### Standard Workflow

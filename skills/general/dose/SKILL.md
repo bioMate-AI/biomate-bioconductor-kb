@@ -11,8 +11,8 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 4.6.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Imports:** AnnotationDbi, enrichit, ggplot2, GOSemSim, reshape2, yulab.utils
+- **Version:** 4.8.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** AnnotationDbi, enrichit, ggplot2, GOSemSim, gson, memoise, reshape2, yulab.utils
 - **Install:** `BiocManager::install("DOSE")`
 
 ## When to Use

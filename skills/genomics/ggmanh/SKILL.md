@@ -7,6 +7,15 @@ user-invocable: false
 
 # ggmanh
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** ggplot2
+- **Imports:** gdsfmt, ggrepel, paletteer, RColorBrewer, rlang, scales, SeqArray, tidyr, dplyr, pals, magrittr
+- **Install:** `BiocManager::install("ggmanh")`
+
 ## Workflows
 
 ### Standard Workflow

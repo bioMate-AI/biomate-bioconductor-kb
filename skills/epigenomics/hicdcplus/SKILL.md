@@ -7,6 +7,14 @@ user-invocable: false
 
 # HiCDCPlus
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Rcpp, InteractionSet, GenomicInteractions, bbmle, pscl, BSgenome, data.table, dplyr, tidyr, GenomeInfoDb, rlang, MASS, GenomicRanges, IRanges, tibble, R.utils, Biostrings, rtracklayer, S4Vectors
+- **Install:** `BiocManager::install("HiCDCPlus")`
+
 ## Workflows
 
 ### Standard Workflow

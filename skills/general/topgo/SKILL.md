@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.64.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.66.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, graph, Biobase, GO.db, AnnotationDbi, SparseM
 - **Imports:** lattice, matrixStats, DBI
 - **Install:** `BiocManager::install("topGO")`

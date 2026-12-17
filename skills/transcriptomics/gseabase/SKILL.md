@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.74.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.75.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, Biobase, annotate, graph
 - **Imports:** AnnotationDbi, XML
 - **System requirements:** URL

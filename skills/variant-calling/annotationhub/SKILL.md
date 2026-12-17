@@ -17,7 +17,7 @@ Access a large collection of biologically relevant annotation resources (genome 
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 4.2.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 4.4.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** BiocGenerics, BiocFileCache
 - **Imports:** RSQLite, BiocManager, BiocVersion, curl, rappdirs, AnnotationDbi, S4Vectors, httr2, yaml, dplyr, BiocBaseUtils
 - **Install:** `BiocManager::install("AnnotationHub")`

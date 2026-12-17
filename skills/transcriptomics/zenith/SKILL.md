@@ -7,6 +7,15 @@ user-invocable: false
 
 # Zenith
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** limma
+- **Imports:** variancePartition, EnrichmentBrowser, GSEABase, msigdbr, Rfast, ggplot2, tidyr, dplyr, reshape2, progress, Rdpack
+- **Install:** `BiocManager::install("zenith")`
+
 ## Workflows
 
 ### Standard Workflow

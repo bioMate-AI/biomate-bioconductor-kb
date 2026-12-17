@@ -24,7 +24,7 @@ skills/  (200 packages · 12 domains)                  ⭐ = rising star
 
 A package that supports multiple analyses lists each as a `### ` recipe under a **`## Workflows`** section (e.g. DESeq2 → standard / multi-factor / LRT; crisprscore → on-target / off-target / indel scoring). The most-used 100 cover ~56% of Bioconductor analysis-package download volume; the rising-star 100 surface newly-important methods before they reach the top by volume. Beyond this 200-package sample, the full BioMate KB has runnable workflows for **1,818** Bioconductor packages — **~87% of analysis-package download volume** — available via [BioMate Cloud](https://biomate.ai).
 
-**Bioconductor version:** the current Bioconductor release is **3.24** (released 2026-11-25, R 4.6) — recorded in `MANIFEST.json` (`bioconductor_version`). The download **ranking** (`bioc_pkg_scores.tab`) was refreshed from the live Bioconductor stats on **2026-12-16**. Per-package skill bodies were last **vignette-grounded against Bioconductor 3.23** (`MANIFEST.json` → `grounding_version`); regrounding the 200 bodies to 3.24 is tracked for the next release. The DESeq2 and apeglm skills' version lines were re-verified against their live 3.24 landing pages this refresh (DESeq2 1.54.1, apeglm 1.36.0). Pin a different snapshot with `BIOC_VERSION=… python3 extraction/fetch_authoritative_sources.py`. (`release` is a moving pointer that drops packages as it advances, so the KB records an explicit version rather than tracking `release`.)
+**Bioconductor version:** the current Bioconductor release is **3.24** (released 2026-11-25, R 4.6) — recorded in `MANIFEST.json` (`bioconductor_version`). The download **ranking** (`bioc_pkg_scores.tab`) was refreshed from the live Bioconductor stats on **2026-12-16**. The 200 per-package **Dependencies & Environment** blocks (Version · Depends · Imports) were **re-grounded to Bioconductor 3.24** (`MANIFEST.json` → `grounding_version` = `3.24`) from the live release VIEWS manifests fetched **2026-12-17** (`https://bioconductor.org/packages/3.24/bioc/VIEWS` + the `/data/annotation` and `/data/experiment` VIEWS). 196 packages resolved to their live 3.24 version/dependencies; 4 deprecated/removed packages (LinTInd, supersigs, granulator, SGCP) carry an explicit "not present in 3.24" note rather than a fabricated version. The DESeq2 and apeglm `lfcShrink` ashr guidance (DESeq2 #136) is intact. Pin a different snapshot with `BIOC_VERSION=… python3 extraction/fetch_authoritative_sources.py`. (`release` is a moving pointer that drops packages as it advances, so the KB records an explicit version rather than tracking `release`.)
 
 ## Full package list
 
@@ -197,10 +197,12 @@ The extraction code (`extraction/extract_skill.py`) is intentionally minimal (~3
 
 ## Versioning
 
-**v2.1.0** (2026-12-16) — full history in **[CHANGELOG.md](CHANGELOG.md)**. Current Bioconductor
-release **3.24** (recorded in `MANIFEST.json`); ranking source refreshed to the live 2026-12-16
-snapshot; per-package bodies vignette-grounded at **3.23** (regrounding to 3.24 tracked). This
-release also fixes the DESeq2 `lfcShrink` sign-flip guidance (prefer `type="ashr"`; DESeq2 #136).
+**v3.0.0** (2026-12-17) — full history in **[CHANGELOG.md](CHANGELOG.md)**. The 200 per-package
+Dependencies & Environment blocks were **re-grounded to Bioconductor 3.24** from the live release
+VIEWS manifests (`grounding_version` advanced **3.23 → 3.24**): every Version line set to its 3.24
+version and Depends/Imports refreshed to match. Builds on v2.1.0 (ranking refreshed to the live
+2026-12-16 snapshot; DESeq2 `lfcShrink` sign-flip guidance fixed to prefer `type="ashr"`, DESeq2 #136,
+retained intact).
 
 Since v1.0.0: coverage doubled to **200 packages** (added the top 100 rising stars), per-package
 `## Workflows` recipes, and a full package table + coverage charts.

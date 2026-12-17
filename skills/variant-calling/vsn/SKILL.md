@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 3.80.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 3.82.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** Biobase
 - **Imports:** affy, limma, lattice, ggplot2
 - **Install:** `BiocManager::install("vsn")`

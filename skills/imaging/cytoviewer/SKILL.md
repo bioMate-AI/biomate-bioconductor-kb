@@ -7,6 +7,14 @@ user-invocable: false
 
 # cytoviewer
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** shiny, shinydashboard, colourpicker, shinycssloaders, svgPanZoom, htmlwidgets, viridis, archive, RColorBrewer, svglite, EBImage, cytomapper, ggplot2, ggraph, tidygraph, rlang, SingleCellExperiment, SpatialExperiment, S4Vectors, SummarizedExperiment
+- **Install:** `BiocManager::install("cytoviewer")`
+
 ## Workflows
 
 ### Standard Workflow

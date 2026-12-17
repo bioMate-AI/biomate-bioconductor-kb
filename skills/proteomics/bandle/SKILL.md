@@ -7,6 +7,15 @@ user-invocable: false
 
 # bandle
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** S4Vectors, Biobase, MSnbase, pRoloc
+- **Imports:** Rcpp, pRolocdata, lbfgs, ggplot2, dplyr, plyr, knitr, BiocParallel, robustbase, BiocStyle, ggalluvial, ggrepel, tidyr, circlize, rlang, RColorBrewer, gtools, gridExtra, coda
+- **Install:** `BiocManager::install("bandle")`
+
 ## Workflows
 
 ### Standard Workflow

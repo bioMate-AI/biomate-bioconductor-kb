@@ -7,6 +7,15 @@ user-invocable: false
 
 # escheR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** ggplot2
+- **Imports:** SpatialExperiment, SingleCellExperiment, rlang, SummarizedExperiment
+- **Install:** `BiocManager::install("escheR")`
+
 ## Workflows
 
 ### Standard Workflow

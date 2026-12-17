@@ -7,6 +7,14 @@ user-invocable: false
 
 # awst
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.22.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** SummarizedExperiment
+- **Install:** `BiocManager::install("awst")`
+
 ## Workflows
 
 ### Standard Workflow

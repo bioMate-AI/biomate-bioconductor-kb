@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.40.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.42.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** Matrix, Biobase, ggplot2, VGAM, DDRTree
 - **Imports:** igraph, BiocGenerics, HSMMSingleCell, plyr, cluster, combinat, fastICA, irlba, matrixStats, Rtsne, MASS, reshape2, leidenbase, limma, tibble, dplyr, pheatmap, stringr, proxy, slam, viridis, biocViews, RANN, Rcpp
 - **System requirements:** URL

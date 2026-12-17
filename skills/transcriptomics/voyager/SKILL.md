@@ -7,6 +7,15 @@ user-invocable: false
 
 # Voyager
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** SpatialFeatureExperiment
+- **Imports:** BiocParallel, bluster, DelayedArray, ggnewscale, ggplot2, lifecycle, Matrix, MatrixGenerics, memuse, patchwork, rlang, RSpectra, S4Vectors, scales, scico, sf, SingleCellExperiment, SpatialExperiment, spdep, SummarizedExperiment, terra, zeallot
+- **Install:** `BiocManager::install("Voyager")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -7,6 +7,14 @@ user-invocable: false
 
 # scDesign3
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.12.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** dplyr, tibble, mgcv, gamlss, gamlss.dist, SummarizedExperiment, SingleCellExperiment, mclust, mvtnorm, pbmcapply, umap, ggplot2, irlba, viridis, BiocParallel, matrixStats, Matrix, sparseMVN, coop
+- **Install:** `BiocManager::install("scDesign3")`
+
 ## Workflows
 
 ### Standard Workflow

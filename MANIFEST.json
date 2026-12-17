@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "generated_at": "2026-12-16T00:00:00+00:00",
-  "packages_generated_at": "2026-06-15T00:00:00+00:00",
+  "version": "3.0.0",
+  "generated_at": "2026-12-17T00:00:00+00:00",
+  "packages_generated_at": "2026-12-17T00:00:00+00:00",
   "total_packages": 200,
   "skipped": 0,
   "by_domain": {
@@ -24,707 +24,707 @@
       "name": "Biobase",
       "score": 58775,
       "domain": "general",
-      "chars": 5205,
+      "chars": 5191,
       "path": "skills/general/biobase/SKILL.md"
     },
     {
       "name": "Biostrings",
       "score": 53393,
       "domain": "genomics",
-      "chars": 5229,
+      "chars": 5214,
       "path": "skills/genomics/biostrings/SKILL.md"
     },
     {
       "name": "GenomicRanges",
       "score": 52397,
       "domain": "genomics",
-      "chars": 18641,
+      "chars": 18617,
       "path": "skills/genomics/genomicranges/SKILL.md"
     },
     {
       "name": "KEGGREST",
       "score": 42757,
       "domain": "genomics",
-      "chars": 5031,
+      "chars": 5017,
       "path": "skills/genomics/keggrest/SKILL.md"
     },
     {
       "name": "limma",
       "score": 40206,
       "domain": "transcriptomics",
-      "chars": 11579,
+      "chars": 11543,
       "path": "skills/transcriptomics/limma/SKILL.md"
     },
     {
       "name": "ggtree",
       "score": 31029,
       "domain": "genomics",
-      "chars": 6148,
+      "chars": 6146,
       "path": "skills/genomics/ggtree/SKILL.md"
     },
     {
       "name": "DESeq2",
       "score": 29333,
       "domain": "transcriptomics",
-      "chars": 19408,
+      "chars": 21182,
       "path": "skills/transcriptomics/deseq2/SKILL.md"
     },
     {
       "name": "Rsamtools",
       "score": 28863,
       "domain": "genomics",
-      "chars": 5178,
+      "chars": 5163,
       "path": "skills/genomics/rsamtools/SKILL.md"
     },
     {
       "name": "fgsea",
       "score": 28571,
       "domain": "transcriptomics",
-      "chars": 9614,
+      "chars": 9600,
       "path": "skills/transcriptomics/fgsea/SKILL.md"
     },
     {
       "name": "treeio",
       "score": 28414,
       "domain": "transcriptomics",
-      "chars": 4048,
+      "chars": 4034,
       "path": "skills/transcriptomics/treeio/SKILL.md"
     },
     {
       "name": "edgeR",
       "score": 27757,
       "domain": "transcriptomics",
-      "chars": 12178,
+      "chars": 12106,
       "path": "skills/transcriptomics/edger/SKILL.md"
     },
     {
       "name": "enrichplot",
       "score": 26643,
       "domain": "enrichment",
-      "chars": 5397,
+      "chars": 5382,
       "path": "skills/enrichment/enrichplot/SKILL.md"
     },
     {
       "name": "clusterProfiler",
       "score": 25826,
       "domain": "genomics",
-      "chars": 4101,
+      "chars": 4087,
       "path": "skills/genomics/clusterprofiler/SKILL.md"
     },
     {
       "name": "DOSE",
       "score": 25387,
       "domain": "general",
-      "chars": 2600,
+      "chars": 2601,
       "path": "skills/general/dose/SKILL.md"
     },
     {
       "name": "GenomicAlignments",
       "score": 25110,
       "domain": "genomics",
-      "chars": 5564,
+      "chars": 5455,
       "path": "skills/genomics/genomicalignments/SKILL.md"
     },
     {
       "name": "qvalue",
       "score": 24596,
       "domain": "general",
-      "chars": 6188,
+      "chars": 6168,
       "path": "skills/general/qvalue/SKILL.md"
     },
     {
       "name": "biomaRt",
       "score": 23911,
       "domain": "annotation",
-      "chars": 18153,
+      "chars": 18092,
       "path": "skills/annotation/biomart/SKILL.md"
     },
     {
       "name": "GOSemSim",
       "score": 23871,
       "domain": "genomics",
-      "chars": 3929,
+      "chars": 3921,
       "path": "skills/genomics/gosemsim/SKILL.md"
     },
     {
       "name": "rtracklayer",
       "score": 23763,
       "domain": "genomics",
-      "chars": 4973,
+      "chars": 4959,
       "path": "skills/genomics/rtracklayer/SKILL.md"
     },
     {
       "name": "ComplexHeatmap",
       "score": 21260,
       "domain": "genomics",
-      "chars": 5616,
+      "chars": 5602,
       "path": "skills/genomics/complexheatmap/SKILL.md"
     },
     {
       "name": "SingleCellExperiment",
       "score": 20770,
       "domain": "single-cell",
-      "chars": 16409,
+      "chars": 16382,
       "path": "skills/single-cell/singlecellexperiment/SKILL.md"
     },
     {
       "name": "annotate",
       "score": 20151,
       "domain": "genomics",
-      "chars": 11858,
+      "chars": 11843,
       "path": "skills/genomics/annotate/SKILL.md"
     },
     {
       "name": "GenomicFeatures",
       "score": 18777,
       "domain": "genomics",
-      "chars": 4899,
+      "chars": 4884,
       "path": "skills/genomics/genomicfeatures/SKILL.md"
     },
     {
       "name": "AnnotationHub",
       "score": 13874,
       "domain": "variant-calling",
-      "chars": 11843,
+      "chars": 11794,
       "path": "skills/variant-calling/annotationhub/SKILL.md"
     },
     {
       "name": "genefilter",
       "score": 13857,
       "domain": "general",
-      "chars": 4987,
+      "chars": 4915,
       "path": "skills/general/genefilter/SKILL.md"
     },
     {
       "name": "BSgenome",
       "score": 13841,
       "domain": "genomics",
-      "chars": 4813,
+      "chars": 4798,
       "path": "skills/genomics/bsgenome/SKILL.md"
     },
     {
       "name": "GEOquery",
       "score": 13098,
       "domain": "transcriptomics",
-      "chars": 5654,
+      "chars": 5649,
       "path": "skills/transcriptomics/geoquery/SKILL.md"
     },
     {
       "name": "GSEABase",
       "score": 11381,
       "domain": "transcriptomics",
-      "chars": 5546,
+      "chars": 5532,
       "path": "skills/transcriptomics/gseabase/SKILL.md"
     },
     {
       "name": "scuttle",
       "score": 11149,
       "domain": "transcriptomics",
-      "chars": 6145,
+      "chars": 6131,
       "path": "skills/transcriptomics/scuttle/SKILL.md"
     },
     {
       "name": "GSVA",
       "score": 9981,
       "domain": "transcriptomics",
-      "chars": 5730,
+      "chars": 5734,
       "path": "skills/transcriptomics/gsva/SKILL.md"
     },
     {
       "name": "VariantAnnotation",
       "score": 9718,
       "domain": "variant-calling",
-      "chars": 5981,
+      "chars": 5967,
       "path": "skills/variant-calling/variantannotation/SKILL.md"
     },
     {
       "name": "sva",
       "score": 9631,
       "domain": "transcriptomics",
-      "chars": 6046,
+      "chars": 6032,
       "path": "skills/transcriptomics/sva/SKILL.md"
     },
     {
       "name": "ExperimentHub",
       "score": 9622,
       "domain": "general",
-      "chars": 4285,
+      "chars": 4271,
       "path": "skills/general/experimenthub/SKILL.md"
     },
     {
       "name": "scater",
       "score": 9135,
       "domain": "transcriptomics",
-      "chars": 16195,
+      "chars": 16160,
       "path": "skills/transcriptomics/scater/SKILL.md"
     },
     {
       "name": "affy",
       "score": 9119,
       "domain": "transcriptomics",
-      "chars": 5635,
+      "chars": 5619,
       "path": "skills/transcriptomics/affy/SKILL.md"
     },
     {
       "name": "SpatialExperiment",
       "score": 8001,
       "domain": "transcriptomics",
-      "chars": 5584,
+      "chars": 5570,
       "path": "skills/transcriptomics/spatialexperiment/SKILL.md"
     },
     {
       "name": "MultiAssayExperiment",
       "score": 7796,
       "domain": "general",
-      "chars": 5216,
+      "chars": 5202,
       "path": "skills/general/multiassayexperiment/SKILL.md"
     },
     {
       "name": "phyloseq",
       "score": 7237,
       "domain": "metagenomics",
-      "chars": 5442,
+      "chars": 5428,
       "path": "skills/metagenomics/phyloseq/SKILL.md"
     },
     {
       "name": "EnhancedVolcano",
       "score": 7174,
       "domain": "transcriptomics",
-      "chars": 5216,
+      "chars": 5198,
       "path": "skills/transcriptomics/enhancedvolcano/SKILL.md"
     },
     {
       "name": "biomformat",
       "score": 7058,
       "domain": "metagenomics",
-      "chars": 4518,
+      "chars": 4504,
       "path": "skills/metagenomics/biomformat/SKILL.md"
     },
     {
       "name": "ShortRead",
       "score": 7019,
       "domain": "genomics",
-      "chars": 5037,
+      "chars": 5023,
       "path": "skills/genomics/shortread/SKILL.md"
     },
     {
       "name": "scran",
       "score": 6937,
       "domain": "transcriptomics",
-      "chars": 18050,
+      "chars": 18012,
       "path": "skills/transcriptomics/scran/SKILL.md"
     },
     {
       "name": "metapod",
       "score": 6616,
       "domain": "transcriptomics",
-      "chars": 5542,
+      "chars": 5528,
       "path": "skills/transcriptomics/metapod/SKILL.md"
     },
     {
       "name": "KEGGgraph",
       "score": 6536,
       "domain": "annotation",
-      "chars": 5358,
+      "chars": 5344,
       "path": "skills/annotation/kegggraph/SKILL.md"
     },
     {
       "name": "glmGamPoi",
       "score": 6526,
       "domain": "transcriptomics",
-      "chars": 5382,
+      "chars": 5368,
       "path": "skills/transcriptomics/glmgampoi/SKILL.md"
     },
     {
       "name": "vsn",
       "score": 6468,
       "domain": "variant-calling",
-      "chars": 7356,
+      "chars": 7342,
       "path": "skills/variant-calling/vsn/SKILL.md"
     },
     {
       "name": "pcaMethods",
       "score": 6320,
       "domain": "general",
-      "chars": 5927,
+      "chars": 5911,
       "path": "skills/general/pcamethods/SKILL.md"
     },
     {
       "name": "biovizBase",
       "score": 6210,
       "domain": "general",
-      "chars": 5448,
+      "chars": 5434,
       "path": "skills/general/biovizbase/SKILL.md"
     },
     {
       "name": "txdbmaker",
       "score": 6055,
       "domain": "genomics",
-      "chars": 5104,
+      "chars": 5088,
       "path": "skills/genomics/txdbmaker/SKILL.md"
     },
     {
       "name": "apeglm",
       "score": 5873,
       "domain": "transcriptomics",
-      "chars": 6657,
+      "chars": 8088,
       "path": "skills/transcriptomics/apeglm/SKILL.md"
     },
     {
       "name": "SingleR",
       "score": 5680,
       "domain": "transcriptomics",
-      "chars": 4289,
+      "chars": 4271,
       "path": "skills/transcriptomics/singler/SKILL.md"
     },
     {
       "name": "pathview",
       "score": 5519,
       "domain": "transcriptomics",
-      "chars": 10366,
+      "chars": 10352,
       "path": "skills/transcriptomics/pathview/SKILL.md"
     },
     {
       "name": "graphite",
       "score": 5247,
       "domain": "general",
-      "chars": 5555,
+      "chars": 5541,
       "path": "skills/general/graphite/SKILL.md"
     },
     {
       "name": "biocViews",
       "score": 5169,
       "domain": "genomics",
-      "chars": 5025,
+      "chars": 5011,
       "path": "skills/genomics/biocviews/SKILL.md"
     },
     {
       "name": "DirichletMultinomial",
       "score": 5069,
       "domain": "metagenomics",
-      "chars": 3978,
+      "chars": 3964,
       "path": "skills/metagenomics/dirichletmultinomial/SKILL.md"
     },
     {
       "name": "ReactomePA",
       "score": 5047,
       "domain": "enrichment",
-      "chars": 9661,
+      "chars": 9654,
       "path": "skills/enrichment/reactomepa/SKILL.md"
     },
     {
       "name": "tximport",
       "score": 4848,
       "domain": "transcriptomics",
-      "chars": 8211,
+      "chars": 8103,
       "path": "skills/transcriptomics/tximport/SKILL.md"
     },
     {
       "name": "batchelor",
       "score": 4803,
       "domain": "transcriptomics",
-      "chars": 17056,
+      "chars": 17027,
       "path": "skills/transcriptomics/batchelor/SKILL.md"
     },
     {
       "name": "ResidualMatrix",
       "score": 4742,
       "domain": "general",
-      "chars": 5237,
+      "chars": 5176,
       "path": "skills/general/residualmatrix/SKILL.md"
     },
     {
       "name": "basilisk",
       "score": 4508,
       "domain": "general",
-      "chars": 5682,
+      "chars": 5668,
       "path": "skills/general/basilisk/SKILL.md"
     },
     {
       "name": "mixOmics",
       "score": 4431,
       "domain": "proteomics",
-      "chars": 5502,
+      "chars": 5486,
       "path": "skills/proteomics/mixomics/SKILL.md"
     },
     {
       "name": "gypsum",
       "score": 4427,
       "domain": "general",
-      "chars": 5597,
+      "chars": 5533,
       "path": "skills/general/gypsum/SKILL.md"
     },
     {
       "name": "mzR",
       "score": 4414,
       "domain": "proteomics",
-      "chars": 4702,
+      "chars": 4688,
       "path": "skills/proteomics/mzr/SKILL.md"
     },
     {
       "name": "DNAcopy",
       "score": 4385,
       "domain": "genomics",
-      "chars": 5582,
+      "chars": 5541,
       "path": "skills/genomics/dnacopy/SKILL.md"
     },
     {
       "name": "MsCoreUtils",
       "score": 4328,
       "domain": "proteomics",
-      "chars": 4855,
+      "chars": 4841,
       "path": "skills/proteomics/mscoreutils/SKILL.md"
     },
     {
       "name": "MSnbase",
       "score": 4224,
       "domain": "proteomics",
-      "chars": 12723,
+      "chars": 12692,
       "path": "skills/proteomics/msnbase/SKILL.md"
     },
     {
       "name": "geneplotter",
       "score": 4122,
       "domain": "general",
-      "chars": 4388,
+      "chars": 4374,
       "path": "skills/general/geneplotter/SKILL.md"
     },
     {
       "name": "monocle",
       "score": 3926,
       "domain": "transcriptomics",
-      "chars": 4753,
+      "chars": 4739,
       "path": "skills/transcriptomics/monocle/SKILL.md"
     },
     {
       "name": "mzID",
       "score": 3868,
       "domain": "proteomics",
-      "chars": 4502,
+      "chars": 4488,
       "path": "skills/proteomics/mzid/SKILL.md"
     },
     {
       "name": "seqLogo",
       "score": 3853,
       "domain": "general",
-      "chars": 4277,
+      "chars": 4515,
       "path": "skills/general/seqlogo/SKILL.md"
     },
     {
       "name": "TFBSTools",
       "score": 3804,
       "domain": "genomics",
-      "chars": 5935,
+      "chars": 5921,
       "path": "skills/genomics/tfbstools/SKILL.md"
     },
     {
       "name": "Gviz",
       "score": 3738,
       "domain": "genomics",
-      "chars": 5379,
+      "chars": 5376,
       "path": "skills/genomics/gviz/SKILL.md"
     },
     {
       "name": "DECIPHER",
       "score": 3662,
       "domain": "genomics",
-      "chars": 6331,
+      "chars": 6318,
       "path": "skills/genomics/decipher/SKILL.md"
     },
     {
       "name": "AUCell",
       "score": 3658,
       "domain": "transcriptomics",
-      "chars": 6252,
+      "chars": 6119,
       "path": "skills/transcriptomics/aucell/SKILL.md"
     },
     {
       "name": "QFeatures",
       "score": 3657,
       "domain": "proteomics",
-      "chars": 6694,
+      "chars": 6687,
       "path": "skills/proteomics/qfeatures/SKILL.md"
     },
     {
       "name": "siggenes",
       "score": 3641,
       "domain": "transcriptomics",
-      "chars": 6245,
+      "chars": 6231,
       "path": "skills/transcriptomics/siggenes/SKILL.md"
     },
     {
       "name": "OrganismDbi",
       "score": 3387,
       "domain": "genomics",
-      "chars": 5520,
+      "chars": 5506,
       "path": "skills/genomics/organismdbi/SKILL.md"
     },
     {
       "name": "flowCore",
       "score": 3367,
       "domain": "imaging",
-      "chars": 5125,
+      "chars": 5111,
       "path": "skills/imaging/flowcore/SKILL.md"
     },
     {
       "name": "EBImage",
       "score": 3335,
       "domain": "imaging",
-      "chars": 6135,
+      "chars": 6119,
       "path": "skills/imaging/ebimage/SKILL.md"
     },
     {
       "name": "ConsensusClusterPlus",
       "score": 3307,
       "domain": "genomics",
-      "chars": 4966,
+      "chars": 4924,
       "path": "skills/genomics/consensusclusterplus/SKILL.md"
     },
     {
       "name": "illuminaio",
       "score": 3258,
       "domain": "transcriptomics",
-      "chars": 4325,
+      "chars": 4311,
       "path": "skills/transcriptomics/illuminaio/SKILL.md"
     },
     {
       "name": "zellkonverter",
       "score": 3256,
       "domain": "single-cell",
-      "chars": 5038,
+      "chars": 4903,
       "path": "skills/single-cell/zellkonverter/SKILL.md"
     },
     {
       "name": "MetaboCoreUtils",
       "score": 3219,
       "domain": "transcriptomics",
-      "chars": 6176,
+      "chars": 6162,
       "path": "skills/transcriptomics/metabocoreutils/SKILL.md"
     },
     {
       "name": "scDblFinder",
       "score": 3215,
       "domain": "transcriptomics",
-      "chars": 5939,
+      "chars": 5926,
       "path": "skills/transcriptomics/scdblfinder/SKILL.md"
     },
     {
       "name": "dada2",
       "score": 3203,
       "domain": "transcriptomics",
-      "chars": 5413,
+      "chars": 5399,
       "path": "skills/transcriptomics/dada2/SKILL.md"
     },
     {
       "name": "STRINGdb",
       "score": 3164,
       "domain": "proteomics",
-      "chars": 5480,
+      "chars": 5466,
       "path": "skills/proteomics/stringdb/SKILL.md"
     },
     {
       "name": "PSMatch",
       "score": 3162,
       "domain": "proteomics",
-      "chars": 5724,
+      "chars": 5710,
       "path": "skills/proteomics/psmatch/SKILL.md"
     },
     {
       "name": "TrajectoryUtils",
       "score": 3031,
       "domain": "transcriptomics",
-      "chars": 5279,
+      "chars": 5265,
       "path": "skills/transcriptomics/trajectoryutils/SKILL.md"
     },
     {
       "name": "ggbio",
       "score": 2979,
       "domain": "genomics",
-      "chars": 4603,
+      "chars": 4589,
       "path": "skills/genomics/ggbio/SKILL.md"
     },
     {
       "name": "bumphunter",
       "score": 2955,
       "domain": "epigenomics",
-      "chars": 5676,
+      "chars": 5662,
       "path": "skills/epigenomics/bumphunter/SKILL.md"
     },
     {
       "name": "DropletUtils",
       "score": 2931,
       "domain": "transcriptomics",
-      "chars": 16778,
+      "chars": 16727,
       "path": "skills/transcriptomics/dropletutils/SKILL.md"
     },
     {
       "name": "ChIPseeker",
       "score": 2896,
       "domain": "epigenomics",
-      "chars": 15251,
+      "chars": 15225,
       "path": "skills/epigenomics/chipseeker/SKILL.md"
     },
     {
       "name": "minfi",
       "score": 2771,
       "domain": "epigenomics",
-      "chars": 16568,
+      "chars": 16484,
       "path": "skills/epigenomics/minfi/SKILL.md"
     },
     {
       "name": "gdsfmt",
       "score": 2734,
       "domain": "general",
-      "chars": 4916,
+      "chars": 5153,
       "path": "skills/general/gdsfmt/SKILL.md"
     },
     {
       "name": "topGO",
       "score": 2731,
       "domain": "general",
-      "chars": 5908,
+      "chars": 5893,
       "path": "skills/general/topgo/SKILL.md"
     },
     {
       "name": "MAST",
       "score": 2721,
       "domain": "transcriptomics",
-      "chars": 6075,
+      "chars": 6051,
       "path": "skills/transcriptomics/mast/SKILL.md"
     },
     {
       "name": "snpStats",
       "score": 2666,
       "domain": "variant-calling",
-      "chars": 5693,
+      "chars": 5679,
       "path": "skills/variant-calling/snpstats/SKILL.md"
     },
     {
       "name": "TreeSummarizedExperiment",
       "score": 2666,
       "domain": "single-cell",
-      "chars": 5559,
+      "chars": 5545,
       "path": "skills/single-cell/treesummarizedexperiment/SKILL.md"
     },
     {
       "name": "msa",
       "score": 2589,
       "domain": "transcriptomics",
-      "chars": 4583,
+      "chars": 4588,
       "path": "skills/transcriptomics/msa/SKILL.md"
     },
     {
       "name": "microbiome",
       "score": 2520,
       "domain": "metagenomics",
-      "chars": 3658,
+      "chars": 3644,
       "path": "skills/metagenomics/microbiome/SKILL.md"
     },
     {
       "name": "epigraHMM",
       "score": 5050,
       "domain": "epigenomics",
-      "chars": 6919,
+      "chars": 7388,
       "path": "skills/epigenomics/epigrahmm/SKILL.md",
       "rising_star": true
     },
@@ -732,7 +732,7 @@
       "name": "extraChIPs",
       "score": 4609,
       "domain": "epigenomics",
-      "chars": 4811,
+      "chars": 5375,
       "path": "skills/epigenomics/extrachips/SKILL.md",
       "rising_star": true
     },
@@ -740,7 +740,7 @@
       "name": "HiCDCPlus",
       "score": 4487,
       "domain": "epigenomics",
-      "chars": 5353,
+      "chars": 5799,
       "path": "skills/epigenomics/hicdcplus/SKILL.md",
       "rising_star": true
     },
@@ -748,7 +748,7 @@
       "name": "HiCExperiment",
       "score": 5135,
       "domain": "epigenomics",
-      "chars": 4112,
+      "chars": 4507,
       "path": "skills/epigenomics/hicexperiment/SKILL.md",
       "rising_star": true
     },
@@ -756,7 +756,7 @@
       "name": "HiContacts",
       "score": 5036,
       "domain": "epigenomics",
-      "chars": 4989,
+      "chars": 5482,
       "path": "skills/epigenomics/hicontacts/SKILL.md",
       "rising_star": true
     },
@@ -764,7 +764,7 @@
       "name": "MACSr",
       "score": 4281,
       "domain": "epigenomics",
-      "chars": 3560,
+      "chars": 3879,
       "path": "skills/epigenomics/macsr/SKILL.md",
       "rising_star": true
     },
@@ -772,7 +772,7 @@
       "name": "miaSim",
       "score": 4376,
       "domain": "epigenomics",
-      "chars": 3747,
+      "chars": 4110,
       "path": "skills/epigenomics/miasim/SKILL.md",
       "rising_star": true
     },
@@ -780,7 +780,7 @@
       "name": "faers",
       "score": 4238,
       "domain": "general",
-      "chars": 3290,
+      "chars": 3641,
       "path": "skills/general/faers/SKILL.md",
       "rising_star": true
     },
@@ -788,7 +788,7 @@
       "name": "immunotation",
       "score": 4380,
       "domain": "general",
-      "chars": 4072,
+      "chars": 4412,
       "path": "skills/general/immunotation/SKILL.md",
       "rising_star": true
     },
@@ -796,7 +796,7 @@
       "name": "mosbi",
       "score": 4073,
       "domain": "general",
-      "chars": 5467,
+      "chars": 5814,
       "path": "skills/general/mosbi/SKILL.md",
       "rising_star": true
     },
@@ -804,7 +804,7 @@
       "name": "beer",
       "score": 4053,
       "domain": "genomics",
-      "chars": 5281,
+      "chars": 5624,
       "path": "skills/genomics/beer/SKILL.md",
       "rising_star": true
     },
@@ -812,7 +812,7 @@
       "name": "cogeqc",
       "score": 4284,
       "domain": "genomics",
-      "chars": 5194,
+      "chars": 5543,
       "path": "skills/genomics/cogeqc/SKILL.md",
       "rising_star": true
     },
@@ -820,7 +820,7 @@
       "name": "doubletrouble",
       "score": 4368,
       "domain": "genomics",
-      "chars": 3659,
+      "chars": 4024,
       "path": "skills/genomics/doubletrouble/SKILL.md",
       "rising_star": true
     },
@@ -828,7 +828,7 @@
       "name": "epialleleR",
       "score": 4488,
       "domain": "genomics",
-      "chars": 6839,
+      "chars": 7145,
       "path": "skills/genomics/epialleler/SKILL.md",
       "rising_star": true
     },
@@ -836,7 +836,7 @@
       "name": "ggmanh",
       "score": 5185,
       "domain": "genomics",
-      "chars": 5397,
+      "chars": 5772,
       "path": "skills/genomics/ggmanh/SKILL.md",
       "rising_star": true
     },
@@ -844,7 +844,7 @@
       "name": "LinTInd",
       "score": 4543,
       "domain": "genomics",
-      "chars": 6742,
+      "chars": 7051,
       "path": "skills/genomics/lintind/SKILL.md",
       "rising_star": true
     },
@@ -852,7 +852,7 @@
       "name": "MSA2dist",
       "score": 4523,
       "domain": "genomics",
-      "chars": 5175,
+      "chars": 5583,
       "path": "skills/genomics/msa2dist/SKILL.md",
       "rising_star": true
     },
@@ -860,7 +860,7 @@
       "name": "rBLAST",
       "score": 6570,
       "domain": "genomics",
-      "chars": 4890,
+      "chars": 5190,
       "path": "skills/genomics/rblast/SKILL.md",
       "rising_star": true
     },
@@ -868,7 +868,7 @@
       "name": "supersigs",
       "score": 4707,
       "domain": "genomics",
-      "chars": 5907,
+      "chars": 6216,
       "path": "skills/genomics/supersigs/SKILL.md",
       "rising_star": true
     },
@@ -876,7 +876,7 @@
       "name": "syntenet",
       "score": 5824,
       "domain": "genomics",
-      "chars": 6158,
+      "chars": 6533,
       "path": "skills/genomics/syntenet/SKILL.md",
       "rising_star": true
     },
@@ -884,7 +884,7 @@
       "name": "cytoviewer",
       "score": 4119,
       "domain": "imaging",
-      "chars": 5759,
+      "chars": 6268,
       "path": "skills/imaging/cytoviewer/SKILL.md",
       "rising_star": true
     },
@@ -892,7 +892,7 @@
       "name": "lisaClust",
       "score": 5913,
       "domain": "imaging",
-      "chars": 5581,
+      "chars": 6072,
       "path": "skills/imaging/lisaclust/SKILL.md",
       "rising_star": true
     },
@@ -900,7 +900,7 @@
       "name": "rgoslin",
       "score": 5401,
       "domain": "metabolomics",
-      "chars": 4104,
+      "chars": 4373,
       "path": "skills/metabolomics/rgoslin/SKILL.md",
       "rising_star": true
     },
@@ -908,7 +908,7 @@
       "name": "bandle",
       "score": 4096,
       "domain": "proteomics",
-      "chars": 5145,
+      "chars": 5626,
       "path": "skills/proteomics/bandle/SKILL.md",
       "rising_star": true
     },
@@ -916,7 +916,7 @@
       "name": "BioNAR",
       "score": 4141,
       "domain": "proteomics",
-      "chars": 5169,
+      "chars": 5636,
       "path": "skills/proteomics/bionar/SKILL.md",
       "rising_star": true
     },
@@ -924,7 +924,7 @@
       "name": "drugTargetInteractions",
       "score": 4065,
       "domain": "proteomics",
-      "chars": 4936,
+      "chars": 5327,
       "path": "skills/proteomics/drugtargetinteractions/SKILL.md",
       "rising_star": true
     },
@@ -932,7 +932,7 @@
       "name": "MatrixQCvis",
       "score": 4192,
       "domain": "proteomics",
-      "chars": 4593,
+      "chars": 5129,
       "path": "skills/proteomics/matrixqcvis/SKILL.md",
       "rising_star": true
     },
@@ -940,7 +940,7 @@
       "name": "MsBackendMassbank",
       "score": 4348,
       "domain": "proteomics",
-      "chars": 4139,
+      "chars": 4494,
       "path": "skills/proteomics/msbackendmassbank/SKILL.md",
       "rising_star": true
     },
@@ -948,7 +948,7 @@
       "name": "MsDataHub",
       "score": 4940,
       "domain": "proteomics",
-      "chars": 5040,
+      "chars": 5313,
       "path": "skills/proteomics/msdatahub/SKILL.md",
       "rising_star": true
     },
@@ -956,7 +956,7 @@
       "name": "PhIPData",
       "score": 4289,
       "domain": "proteomics",
-      "chars": 5439,
+      "chars": 5808,
       "path": "skills/proteomics/phipdata/SKILL.md",
       "rising_star": true
     },
@@ -964,7 +964,7 @@
       "name": "TargetDecoy",
       "score": 4160,
       "domain": "proteomics",
-      "chars": 5819,
+      "chars": 6122,
       "path": "skills/proteomics/targetdecoy/SKILL.md",
       "rising_star": true
     },
@@ -972,7 +972,7 @@
       "name": "cytoMEM",
       "score": 4310,
       "domain": "single-cell",
-      "chars": 6095,
+      "chars": 6382,
       "path": "skills/single-cell/cytomem/SKILL.md",
       "rising_star": true
     },
@@ -980,7 +980,7 @@
       "name": "demuxmix",
       "score": 5571,
       "domain": "single-cell",
-      "chars": 5998,
+      "chars": 6289,
       "path": "skills/single-cell/demuxmix/SKILL.md",
       "rising_star": true
     },
@@ -988,7 +988,7 @@
       "name": "hoodscanR",
       "score": 4582,
       "domain": "single-cell",
-      "chars": 5789,
+      "chars": 6167,
       "path": "skills/single-cell/hoodscanr/SKILL.md",
       "rising_star": true
     },
@@ -996,7 +996,7 @@
       "name": "MuData",
       "score": 4165,
       "domain": "single-cell",
-      "chars": 4180,
+      "chars": 4570,
       "path": "skills/single-cell/mudata/SKILL.md",
       "rising_star": true
     },
@@ -1004,7 +1004,7 @@
       "name": "scReClassify",
       "score": 4735,
       "domain": "single-cell",
-      "chars": 3274,
+      "chars": 3600,
       "path": "skills/single-cell/screclassify/SKILL.md",
       "rising_star": true
     },
@@ -1012,7 +1012,7 @@
       "name": "ASURAT",
       "score": 4197,
       "domain": "transcriptomics",
-      "chars": 5616,
+      "chars": 5975,
       "path": "skills/transcriptomics/asurat/SKILL.md",
       "rising_star": true
     },
@@ -1020,7 +1020,7 @@
       "name": "awst",
       "score": 4095,
       "domain": "transcriptomics",
-      "chars": 4541,
+      "chars": 4820,
       "path": "skills/transcriptomics/awst/SKILL.md",
       "rising_star": true
     },
@@ -1028,7 +1028,7 @@
       "name": "BindingSiteFinder",
       "score": 4235,
       "domain": "transcriptomics",
-      "chars": 5958,
+      "chars": 6452,
       "path": "skills/transcriptomics/bindingsitefinder/SKILL.md",
       "rising_star": true
     },
@@ -1036,7 +1036,7 @@
       "name": "BloodGen3Module",
       "score": 4473,
       "domain": "transcriptomics",
-      "chars": 5662,
+      "chars": 6079,
       "path": "skills/transcriptomics/bloodgen3module/SKILL.md",
       "rising_star": true
     },
@@ -1044,7 +1044,7 @@
       "name": "BUSseq",
       "score": 5048,
       "domain": "transcriptomics",
-      "chars": 5979,
+      "chars": 6297,
       "path": "skills/transcriptomics/busseq/SKILL.md",
       "rising_star": true
     },
@@ -1052,7 +1052,7 @@
       "name": "cageminer",
       "score": 4134,
       "domain": "transcriptomics",
-      "chars": 5065,
+      "chars": 5411,
       "path": "skills/transcriptomics/cageminer/SKILL.md",
       "rising_star": true
     },
@@ -1060,7 +1060,7 @@
       "name": "cardelino",
       "score": 4096,
       "domain": "transcriptomics",
-      "chars": 5794,
+      "chars": 6185,
       "path": "skills/transcriptomics/cardelino/SKILL.md",
       "rising_star": true
     },
@@ -1068,7 +1068,7 @@
       "name": "CBNplot",
       "score": 4451,
       "domain": "transcriptomics",
-      "chars": 5253,
+      "chars": 5749,
       "path": "skills/transcriptomics/cbnplot/SKILL.md",
       "rising_star": true
     },
@@ -1076,7 +1076,7 @@
       "name": "CellBarcode",
       "score": 4371,
       "domain": "transcriptomics",
-      "chars": 5547,
+      "chars": 5932,
       "path": "skills/transcriptomics/cellbarcode/SKILL.md",
       "rising_star": true
     },
@@ -1084,7 +1084,7 @@
       "name": "cellxgenedp",
       "score": 4243,
       "domain": "transcriptomics",
-      "chars": 4209,
+      "chars": 4529,
       "path": "skills/transcriptomics/cellxgenedp/SKILL.md",
       "rising_star": true
     },
@@ -1092,7 +1092,7 @@
       "name": "condiments",
       "score": 5548,
       "domain": "transcriptomics",
-      "chars": 6263,
+      "chars": 6684,
       "path": "skills/transcriptomics/condiments/SKILL.md",
       "rising_star": true
     },
@@ -1100,7 +1100,7 @@
       "name": "COTAN",
       "score": 4626,
       "domain": "transcriptomics",
-      "chars": 6774,
+      "chars": 7356,
       "path": "skills/transcriptomics/cotan/SKILL.md",
       "rising_star": true
     },
@@ -1108,7 +1108,7 @@
       "name": "crisprBase",
       "score": 5438,
       "domain": "transcriptomics",
-      "chars": 6000,
+      "chars": 6329,
       "path": "skills/transcriptomics/crisprbase/SKILL.md",
       "rising_star": true
     },
@@ -1116,7 +1116,7 @@
       "name": "crisprDesign",
       "score": 5272,
       "domain": "transcriptomics",
-      "chars": 4912,
+      "chars": 5452,
       "path": "skills/transcriptomics/crisprdesign/SKILL.md",
       "rising_star": true
     },
@@ -1124,7 +1124,7 @@
       "name": "crisprScore",
       "score": 5566,
       "domain": "transcriptomics",
-      "chars": 7433,
+      "chars": 7795,
       "path": "skills/transcriptomics/crisprscore/SKILL.md",
       "rising_star": true
     },
@@ -1132,7 +1132,7 @@
       "name": "crisprViz",
       "score": 4599,
       "domain": "transcriptomics",
-      "chars": 5253,
+      "chars": 5665,
       "path": "skills/transcriptomics/crisprviz/SKILL.md",
       "rising_star": true
     },
@@ -1140,7 +1140,7 @@
       "name": "deconvR",
       "score": 4399,
       "domain": "transcriptomics",
-      "chars": 6035,
+      "chars": 6476,
       "path": "skills/transcriptomics/deconvr/SKILL.md",
       "rising_star": true
     },
@@ -1148,7 +1148,7 @@
       "name": "DESpace",
       "score": 4229,
       "domain": "transcriptomics",
-      "chars": 6320,
+      "chars": 6810,
       "path": "skills/transcriptomics/despace/SKILL.md",
       "rising_star": true
     },
@@ -1156,7 +1156,7 @@
       "name": "DExMA",
       "score": 4173,
       "domain": "transcriptomics",
-      "chars": 6538,
+      "chars": 6919,
       "path": "skills/transcriptomics/dexma/SKILL.md",
       "rising_star": true
     },
@@ -1164,7 +1164,7 @@
       "name": "Dino",
       "score": 4181,
       "domain": "transcriptomics",
-      "chars": 6560,
+      "chars": 6930,
       "path": "skills/transcriptomics/dino/SKILL.md",
       "rising_star": true
     },
@@ -1172,7 +1172,7 @@
       "name": "easier",
       "score": 5173,
       "domain": "transcriptomics",
-      "chars": 7405,
+      "chars": 7847,
       "path": "skills/transcriptomics/easier/SKILL.md",
       "rising_star": true
     },
@@ -1180,7 +1180,7 @@
       "name": "epistack",
       "score": 4064,
       "domain": "transcriptomics",
-      "chars": 9557,
+      "chars": 9894,
       "path": "skills/transcriptomics/epistack/SKILL.md",
       "rising_star": true
     },
@@ -1188,7 +1188,7 @@
       "name": "escheR",
       "score": 4959,
       "domain": "transcriptomics",
-      "chars": 6728,
+      "chars": 7078,
       "path": "skills/transcriptomics/escher/SKILL.md",
       "rising_star": true
     },
@@ -1196,7 +1196,7 @@
       "name": "FindIT2",
       "score": 4540,
       "domain": "transcriptomics",
-      "chars": 4909,
+      "chars": 5432,
       "path": "skills/transcriptomics/findit2/SKILL.md",
       "rising_star": true
     },
@@ -1204,7 +1204,7 @@
       "name": "gatom",
       "score": 4135,
       "domain": "transcriptomics",
-      "chars": 6827,
+      "chars": 7218,
       "path": "skills/transcriptomics/gatom/SKILL.md",
       "rising_star": true
     },
@@ -1212,7 +1212,7 @@
       "name": "genomicInstability",
       "score": 4174,
       "domain": "transcriptomics",
-      "chars": 6213,
+      "chars": 6537,
       "path": "skills/transcriptomics/genomicinstability/SKILL.md",
       "rising_star": true
     },
@@ -1220,7 +1220,7 @@
       "name": "GenomicSuperSignature",
       "score": 4635,
       "domain": "transcriptomics",
-      "chars": 8822,
+      "chars": 9233,
       "path": "skills/transcriptomics/genomicsupersignature/SKILL.md",
       "rising_star": true
     },
@@ -1228,7 +1228,7 @@
       "name": "GeoTcgaData",
       "score": 4241,
       "domain": "transcriptomics",
-      "chars": 8646,
+      "chars": 8964,
       "path": "skills/transcriptomics/geotcgadata/SKILL.md",
       "rising_star": true
     },
@@ -1236,7 +1236,7 @@
       "name": "granulator",
       "score": 4638,
       "domain": "transcriptomics",
-      "chars": 6747,
+      "chars": 7056,
       "path": "skills/transcriptomics/granulator/SKILL.md",
       "rising_star": true
     },
@@ -1244,7 +1244,7 @@
       "name": "HarmonizR",
       "score": 4260,
       "domain": "transcriptomics",
-      "chars": 4772,
+      "chars": 5111,
       "path": "skills/transcriptomics/harmonizr/SKILL.md",
       "rising_star": true
     },
@@ -1252,7 +1252,7 @@
       "name": "InterCellar",
       "score": 4660,
       "domain": "transcriptomics",
-      "chars": 3942,
+      "chars": 4545,
       "path": "skills/transcriptomics/intercellar/SKILL.md",
       "rising_star": true
     },
@@ -1260,7 +1260,7 @@
       "name": "mastR",
       "score": 4169,
       "domain": "transcriptomics",
-      "chars": 6212,
+      "chars": 6646,
       "path": "skills/transcriptomics/mastr/SKILL.md",
       "rising_star": true
     },
@@ -1268,7 +1268,7 @@
       "name": "mirTarRnaSeq",
       "score": 4198,
       "domain": "transcriptomics",
-      "chars": 7840,
+      "chars": 8231,
       "path": "skills/transcriptomics/mirtarrnaseq/SKILL.md",
       "rising_star": true
     },
@@ -1276,7 +1276,7 @@
       "name": "MSstatsLiP",
       "score": 5260,
       "domain": "transcriptomics",
-      "chars": 4470,
+      "chars": 4923,
       "path": "skills/transcriptomics/msstatslip/SKILL.md",
       "rising_star": true
     },
@@ -1284,7 +1284,7 @@
       "name": "NanoTube",
       "score": 5062,
       "domain": "transcriptomics",
-      "chars": 3868,
+      "chars": 4180,
       "path": "skills/transcriptomics/nanotube/SKILL.md",
       "rising_star": true
     },
@@ -1292,7 +1292,7 @@
       "name": "nnSVG",
       "score": 5425,
       "domain": "transcriptomics",
-      "chars": 3702,
+      "chars": 4061,
       "path": "skills/transcriptomics/nnsvg/SKILL.md",
       "rising_star": true
     },
@@ -1300,7 +1300,7 @@
       "name": "omicsViewer",
       "score": 4133,
       "domain": "transcriptomics",
-      "chars": 5189,
+      "chars": 5806,
       "path": "skills/transcriptomics/omicsviewer/SKILL.md",
       "rising_star": true
     },
@@ -1308,7 +1308,7 @@
       "name": "ompBAM",
       "score": 4390,
       "domain": "transcriptomics",
-      "chars": 3976,
+      "chars": 4237,
       "path": "skills/transcriptomics/ompbam/SKILL.md",
       "rising_star": true
     },
@@ -1316,7 +1316,7 @@
       "name": "ORFhunteR",
       "score": 4198,
       "domain": "transcriptomics",
-      "chars": 7690,
+      "chars": 8071,
       "path": "skills/transcriptomics/orfhunter/SKILL.md",
       "rising_star": true
     },
@@ -1324,7 +1324,7 @@
       "name": "ProteoDisco",
       "score": 4368,
       "domain": "transcriptomics",
-      "chars": 9153,
+      "chars": 9627,
       "path": "skills/transcriptomics/proteodisco/SKILL.md",
       "rising_star": true
     },
@@ -1332,7 +1332,7 @@
       "name": "ptairMS",
       "score": 4964,
       "domain": "transcriptomics",
-      "chars": 6097,
+      "chars": 6546,
       "path": "skills/transcriptomics/ptairms/SKILL.md",
       "rising_star": true
     },
@@ -1340,7 +1340,7 @@
       "name": "RiboDiPA",
       "score": 4394,
       "domain": "transcriptomics",
-      "chars": 7275,
+      "chars": 7759,
       "path": "skills/transcriptomics/ribodipa/SKILL.md",
       "rising_star": true
     },
@@ -1348,7 +1348,7 @@
       "name": "scanMiR",
       "score": 4342,
       "domain": "transcriptomics",
-      "chars": 4714,
+      "chars": 5097,
       "path": "skills/transcriptomics/scanmir/SKILL.md",
       "rising_star": true
     },
@@ -1356,7 +1356,7 @@
       "name": "scAnnotatR",
       "score": 4451,
       "domain": "transcriptomics",
-      "chars": 5302,
+      "chars": 5709,
       "path": "skills/transcriptomics/scannotatr/SKILL.md",
       "rising_star": true
     },
@@ -1364,7 +1364,7 @@
       "name": "SCArray",
       "score": 4382,
       "domain": "transcriptomics",
-      "chars": 3874,
+      "chars": 4290,
       "path": "skills/transcriptomics/scarray/SKILL.md",
       "rising_star": true
     },
@@ -1372,7 +1372,7 @@
       "name": "sccomp",
       "score": 4937,
       "domain": "transcriptomics",
-      "chars": 7465,
+      "chars": 7950,
       "path": "skills/transcriptomics/sccomp/SKILL.md",
       "rising_star": true
     },
@@ -1380,7 +1380,7 @@
       "name": "scDesign3",
       "score": 4066,
       "domain": "transcriptomics",
-      "chars": 5011,
+      "chars": 5466,
       "path": "skills/transcriptomics/scdesign3/SKILL.md",
       "rising_star": true
     },
@@ -1388,7 +1388,7 @@
       "name": "sechm",
       "score": 6282,
       "domain": "transcriptomics",
-      "chars": 4639,
+      "chars": 5003,
       "path": "skills/transcriptomics/sechm/SKILL.md",
       "rising_star": true
     },
@@ -1396,7 +1396,7 @@
       "name": "SGCP",
       "score": 4455,
       "domain": "transcriptomics",
-      "chars": 6120,
+      "chars": 6429,
       "path": "skills/transcriptomics/sgcp/SKILL.md",
       "rising_star": true
     },
@@ -1404,7 +1404,7 @@
       "name": "SimBu",
       "score": 4184,
       "domain": "transcriptomics",
-      "chars": 5623,
+      "chars": 6036,
       "path": "skills/transcriptomics/simbu/SKILL.md",
       "rising_star": true
     },
@@ -1412,7 +1412,7 @@
       "name": "simpleSeg",
       "score": 5635,
       "domain": "transcriptomics",
-      "chars": 4956,
+      "chars": 5301,
       "path": "skills/transcriptomics/simpleseg/SKILL.md",
       "rising_star": true
     },
@@ -1420,7 +1420,7 @@
       "name": "spatialDE",
       "score": 4781,
       "domain": "transcriptomics",
-      "chars": 6145,
+      "chars": 6522,
       "path": "skills/transcriptomics/spatialde/SKILL.md",
       "rising_star": true
     },
@@ -1428,7 +1428,7 @@
       "name": "SpliceWiz",
       "score": 5009,
       "domain": "transcriptomics",
-      "chars": 8259,
+      "chars": 9034,
       "path": "skills/transcriptomics/splicewiz/SKILL.md",
       "rising_star": true
     },
@@ -1436,7 +1436,7 @@
       "name": "SpotClean",
       "score": 4533,
       "domain": "transcriptomics",
-      "chars": 5905,
+      "chars": 6311,
       "path": "skills/transcriptomics/spotclean/SKILL.md",
       "rising_star": true
     },
@@ -1444,7 +1444,7 @@
       "name": "SpotSweeper",
       "score": 4620,
       "domain": "transcriptomics",
-      "chars": 5939,
+      "chars": 6325,
       "path": "skills/transcriptomics/spotsweeper/SKILL.md",
       "rising_star": true
     },
@@ -1452,7 +1452,7 @@
       "name": "standR",
       "score": 6371,
       "domain": "transcriptomics",
-      "chars": 5305,
+      "chars": 5771,
       "path": "skills/transcriptomics/standr/SKILL.md",
       "rising_star": true
     },
@@ -1460,7 +1460,7 @@
       "name": "Statial",
       "score": 4743,
       "domain": "transcriptomics",
-      "chars": 5858,
+      "chars": 6307,
       "path": "skills/transcriptomics/statial/SKILL.md",
       "rising_star": true
     },
@@ -1468,7 +1468,7 @@
       "name": "tanggle",
       "score": 4592,
       "domain": "transcriptomics",
-      "chars": 4463,
+      "chars": 4774,
       "path": "skills/transcriptomics/tanggle/SKILL.md",
       "rising_star": true
     },
@@ -1476,7 +1476,7 @@
       "name": "TDbasedUFEadv",
       "score": 4120,
       "domain": "transcriptomics",
-      "chars": 7134,
+      "chars": 7454,
       "path": "skills/transcriptomics/tdbasedufeadv/SKILL.md",
       "rising_star": true
     },
@@ -1484,7 +1484,7 @@
       "name": "transformGamPoi",
       "score": 4380,
       "domain": "transcriptomics",
-      "chars": 5222,
+      "chars": 5574,
       "path": "skills/transcriptomics/transformgampoi/SKILL.md",
       "rising_star": true
     },
@@ -1492,7 +1492,7 @@
       "name": "treekoR",
       "score": 4612,
       "domain": "transcriptomics",
-      "chars": 5971,
+      "chars": 6357,
       "path": "skills/transcriptomics/treekor/SKILL.md",
       "rising_star": true
     },
@@ -1500,7 +1500,7 @@
       "name": "vissE",
       "score": 5143,
       "domain": "transcriptomics",
-      "chars": 5457,
+      "chars": 5855,
       "path": "skills/transcriptomics/visse/SKILL.md",
       "rising_star": true
     },
@@ -1508,7 +1508,7 @@
       "name": "Voyager",
       "score": 6323,
       "domain": "transcriptomics",
-      "chars": 6209,
+      "chars": 6750,
       "path": "skills/transcriptomics/voyager/SKILL.md",
       "rising_star": true
     },
@@ -1516,7 +1516,7 @@
       "name": "zenith",
       "score": 5077,
       "domain": "transcriptomics",
-      "chars": 4578,
+      "chars": 4969,
       "path": "skills/transcriptomics/zenith/SKILL.md",
       "rising_star": true
     }
@@ -1524,8 +1524,8 @@
   "rising_stars_added": 100,
   "bioconductor_version": "3.24",
   "bioconductor_release_date": "2026-11-25",
-  "grounding_version": "3.23",
+  "grounding_version": "3.24",
   "ranking_snapshot_date": "2026-12-16",
   "ranking_snapshot_packages": 3213,
-  "refresh_notes": "v2.1.0 (2026-12-16): bioconductor_version advanced 3.21 -> 3.24 (current release, R 4.6); bioc_pkg_scores.tab refreshed from live Bioconductor stats (3213 packages). The per-package `score` fields and skill bodies below are from the 2026-06-15 generation (grounding_version 3.23) and were NOT re-derived this refresh; DESeq2 and apeglm version lines were re-verified against live 3.24 landing pages (DESeq2 1.54.1, apeglm 1.36.0). DESeq2 lfcShrink guidance corrected to prefer type=ashr (DESeq2 #136). No shipped package was removed/deprecated from Bioconductor. Top-100-by-download selection churn vs the old snapshot: entered {UCell, decoupleR, xcms, scrapper, marray}; dropped below rank 100 {ggbio, gdsfmt, topGO, msa, microbiome} (retained in the bundle). The 5 newly-top-100 packages are tracked for addition at the next full regrounding."
+  "refresh_notes": "v3.0.0 (2026-12-17): the 200 per-package Dependencies & Environment blocks were RE-GROUNDED to Bioconductor 3.24 from the live release VIEWS manifests fetched 2026-12-17T03:18Z (https://bioconductor.org/packages/3.24/bioc/VIEWS plus /data/annotation/VIEWS and /data/experiment/VIEWS). For each package the Version line was set to the 3.24 version and Depends/Imports refreshed to match (version constraints stripped, R base-priority packages dropped, order preserved) — the same curated transform used by the existing blocks. 98 existing blocks were updated in place (e.g. DESeq2 1.54.1, edgeR 4.10.1→5.0.0, limma 3.68.3→4.0.0, Biostrings 2.80.1→2.82.0); 98 packages that previously had no Dependencies block were given one grounded in 3.24; all curated prose/workflows/CTA were preserved untouched. grounding_version advanced 3.23→3.24. 4 packages are NOT in the 3.24 VIEWS (deprecated/removed upstream: LinTInd, supersigs, granulator, SGCP) — their bodies carry an explicit 'not present in 3.24 / last shipped 3.23' note with NO fabricated version. 10 packages resolve in the 3.24 VIEWS but carry devel-cycle build metadata (git_branch devel or absent: GSEABase, txdbmaker, OrganismDbi, ggbio, HiCExperiment, HiContacts, immunotation, mosbi, beer, easier); their versions were taken from the live 3.24 VIEWS source.ver and spot-confirmed against the 3.24 landing pages. DESeq2 lfcShrink ashr guidance from v2.1.0 (DESeq2 #136) is intact. bioc_pkg_scores.tab ranking snapshot (3,213 pkgs) and per-package `score` fields remain from the v2.1.0 refresh (2026-12-16); the 5 newly-top-100 packages {UCell, decoupleR, xcms, scrapper, marray} are still tracked for addition at the next full body regeneration (requires the vignette-grounding pipeline / curated bioconductor_tools.db)."
 }

@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.28.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.30.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** circlize, GetoptLong, colorspace, clue, RColorBrewer, GlobalOptions, png, digest, IRanges, matrixStats, foreach, doParallel, codetools
 - **Install:** `BiocManager::install("ComplexHeatmap")`
 

@@ -13,7 +13,7 @@ Pathview is a stand-alone software package for pathway based data integration an
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.52.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.54.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** KEGGgraph, XML, Rgraphviz, graph, png, AnnotationDbi, org.Hs.eg.db, KEGGREST
 - **Install:** `BiocManager::install("pathview")`
 

@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.32.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.0.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** aplot, DOSE, dplyr, enrichit, ggfun, ggnewscale, ggplot2, ggrepel, ggtangle, ggtree, GOSemSim, igraph, purrr, RColorBrewer, reshape2, rlang, scatterpie, tidydr, yulab.utils
 - **Install:** `BiocManager::install("enrichplot")`
 

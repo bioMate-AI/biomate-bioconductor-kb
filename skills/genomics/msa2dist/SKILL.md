@@ -7,6 +7,14 @@ user-invocable: false
 
 # msa2dist
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Rcpp, Biostrings, GenomicRanges, IRanges, MultipleAlignment, ape, doParallel, dplyr, foreach, pwalign, rlang, seqinr, stringi, stringr, tibble, tidyr
+- **Install:** `BiocManager::install("MSA2dist")`
+
 ## Workflows
 
 ### Standard Workflow

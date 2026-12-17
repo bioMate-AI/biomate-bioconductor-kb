@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.24.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.26.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** png, sqldf, plyr, igraph, httr, RColorBrewer, gplots, hash, plotrix
 - **System requirements:** URL
 - **Install:** `BiocManager::install("STRINGdb")`

@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 3.8.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 3.10.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** Biostrings
 - **Imports:** DBI, S4Vectors, IRanges, XVector
 - **Install:** `BiocManager::install("DECIPHER")`

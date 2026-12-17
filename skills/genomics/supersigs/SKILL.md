@@ -7,6 +7,12 @@ user-invocable: false
 
 # supersigs
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Status:** Not present in Bioconductor 3.24 — removed/deprecated upstream; last shipped in Bioconductor 3.23. Version/dependency fields not re-grounded (no live 3.24 record).
+
 ## Workflows
 
 ### Standard Workflow

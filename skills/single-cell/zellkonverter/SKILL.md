@@ -11,8 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.22.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Depends:** cli, DelayedArray, Matrix, reticulate, S4Vectors, SingleCellExperiment, SparseArray, SummarizedExperiment
+- **Version:** 1.24.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** basilisk, cli, DelayedArray, Matrix, reticulate, S4Vectors, SingleCellExperiment, SparseArray, SummarizedExperiment
 - **Install:** `BiocManager::install("zellkonverter")`
 

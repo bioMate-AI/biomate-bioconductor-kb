@@ -7,6 +7,14 @@ user-invocable: false
 
 # mosbi
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** Rcpp, BH, xml2, igraph, fabia, RcppParallel, biclust, isa2, QUBIC, akmbiclust, RColorBrewer
+- **Install:** `BiocManager::install("mosbi")`
+
 ## Workflows
 
 ### Standard Workflow

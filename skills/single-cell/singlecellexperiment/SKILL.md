@@ -17,7 +17,7 @@ S4 class for storing single-cell experiment data including counts, reduced dimen
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.34.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.36.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** SummarizedExperiment
 - **Imports:** S4Vectors, BiocGenerics, GenomicRanges, DelayedArray
 - **System requirements:** URL

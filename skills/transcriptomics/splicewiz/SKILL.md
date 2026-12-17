@@ -7,6 +7,15 @@ user-invocable: false
 
 # SpliceWiz
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** NxtIRFdata
+- **Imports:** ompBAM, scales, magrittr, Rcpp, data.table, fst, ggplot2, AnnotationHub, RSQLite, BiocFileCache, BiocGenerics, BiocParallel, Biostrings, BSgenome, DelayedArray, DelayedMatrixStats, genefilter, GenomeInfoDb, GenomicRanges, HDF5Array, h5mread, htmltools, IRanges, patchwork, pheatmap, progress, plotly, R.utils, rhdf5, rtracklayer, SummarizedExperiment, S4Vectors, shiny, shinyFiles, shinyWidgets, shinydashboard, stringi, rhandsontable, DT, heatmaply, matrixStats, RColorBrewer, rvest, httr
+- **Install:** `BiocManager::install("SpliceWiz")`
+
 ## Workflows
 
 ### Standard Workflow

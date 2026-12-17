@@ -7,6 +7,15 @@ user-invocable: false
 
 # BioNAR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** igraph, poweRlaw, latex2exp, RSpectra, Rdpack
+- **Imports:** stringr, viridis, fgsea, AnnotationDbi, dplyr, GO.db, org.Hs.eg.db, rSpectral, WGCNA, ggplot2, ggrepel, minpack.lm, cowplot, data.table, scales, Matrix
+- **Install:** `BiocManager::install("BioNAR")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -13,8 +13,8 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 4.2.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
-- **Imports:** ape, aplot, cli, dplyr, ggfun, ggiraph, ggplot2, magrittr, purrr, rlang, scales, tidyr, tidytree, treeio, yulab.utils
+- **Version:** 4.4.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** ape, aplot, cli, dplyr, ggfun, ggiraph, ggplot2, magrittr, purrr, rlang, scales, tidyr, tidytree, treelayout, treeio, yulab.utils
 - **Install:** `BiocManager::install("ggtree")`
 
 ## When to Use

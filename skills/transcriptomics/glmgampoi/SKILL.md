@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.24.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.26.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** Rcpp, beachmat, DelayedMatrixStats, matrixStats, MatrixGenerics, SparseArray, S4Vectors, DelayedArray, HDF5Array, Matrix, SummarizedExperiment, SingleCellExperiment, BiocGenerics, rlang, vctrs
 - **System requirements:** C++17
 - **Install:** `BiocManager::install("glmGamPoi")`

@@ -7,6 +7,15 @@ user-invocable: false
 
 # crisprDesign
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.16.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** crisprBase
+- **Imports:** AnnotationDbi, BiocGenerics, Biostrings, BiocParallel, BSgenome, crisprBowtie, crisprScore, GenomeInfoDb, GenomicFeatures, GenomicRanges, IRanges, Matrix, MatrixGenerics, reticulate, rtracklayer, S4Vectors, Seqinfo, stringr, txdbmaker, VariantAnnotation
+- **Install:** `BiocManager::install("crisprDesign")`
+
 ## Workflows
 
 ### Standard Workflow

@@ -7,6 +7,15 @@ user-invocable: false
 
 # beer
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** PhIPData, rjags
+- **Imports:** cli, edgeR, BiocParallel, progressr, SummarizedExperiment
+- **Install:** `BiocManager::install("beer")`
+
 ## Workflows
 
 ### Standard Workflow

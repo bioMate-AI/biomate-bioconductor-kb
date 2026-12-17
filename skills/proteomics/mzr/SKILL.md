@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 2.46.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 2.48.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** Rcpp
 - **Imports:** Biobase, BiocGenerics, ProtGenerics, ncdf4
 - **System requirements:** C++11, GNU make

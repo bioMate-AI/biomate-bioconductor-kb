@@ -11,9 +11,9 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.56.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.58.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** S4Vectors, IRanges, GenomicRanges
-- **Imports:** XVector, rtracklayer, lattice, RColorBrewer, biomaRt, AnnotationDbi, Biobase, GenomicFeatures, ensembldb, BSgenome, Biostrings, biovizBase, Rsamtools, latticeExtra, matrixStats, GenomicAlignments, Seqinfo, GenomeInfoDb, BiocGenerics, digest
+- **Imports:** XVector, rtracklayer, lattice, RColorBrewer, biomaRt, AnnotationDbi, Biobase, GenomicFeatures, ensembldb, BSgenome, Biostrings, biovizBase, Rsamtools, latticeExtra, matrixStats, GenomicAlignments, cigarillo, Seqinfo, GenomeInfoDb, BiocGenerics, digest
 - **Install:** `BiocManager::install("Gviz")`
 
 ## When to Use

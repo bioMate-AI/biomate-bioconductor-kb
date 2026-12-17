@@ -7,6 +7,14 @@ user-invocable: false
 
 # nnSVG
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** SpatialExperiment, SingleCellExperiment, SummarizedExperiment, BRISC, BiocParallel, Matrix, matrixStats
+- **Install:** `BiocManager::install("nnSVG")`
+
 ## Workflows
 
 ### Standard Workflow

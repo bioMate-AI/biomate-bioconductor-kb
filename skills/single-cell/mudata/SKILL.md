@@ -7,6 +7,15 @@ user-invocable: false
 
 # MuData
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Matrix, S4Vectors, rhdf5
+- **Imports:** MultiAssayExperiment, SingleCellExperiment, SummarizedExperiment, DelayedArray, S4Vectors
+- **Install:** `BiocManager::install("MuData")`
+
 ## Workflows
 
 ### Standard Workflow

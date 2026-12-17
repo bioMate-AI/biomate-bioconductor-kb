@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 6.36.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 6.38.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** MASS, lattice, ggplot2
 - **Imports:** igraph, ellipse, corpcor, RColorBrewer, dplyr, tidyr, reshape2, matrixStats, rARPACK, gridExtra, ggrepel, BiocParallel, rgl, rlang
 - **Install:** `BiocManager::install("mixOmics")`

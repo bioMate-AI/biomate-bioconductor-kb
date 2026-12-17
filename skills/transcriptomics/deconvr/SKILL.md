@@ -7,6 +7,15 @@ user-invocable: false
 
 # deconvR
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** data.table
+- **Imports:** S4Vectors, methylKit, IRanges, GenomicRanges, BiocGenerics, foreach, magrittr, matrixStats, e1071, quadprog, nnls, rsq, MASS, dplyr, tidyr, assertthat, minfi
+- **Install:** `BiocManager::install("deconvR")`
+
 ## Workflows
 
 ### Standard Workflow

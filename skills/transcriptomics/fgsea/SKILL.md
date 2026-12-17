@@ -13,7 +13,7 @@ A tabular file with gene symbols in the first column, and a ranked statistic (e.
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.38.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.40.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** Rcpp, data.table, BiocParallel, ggplot2, cowplot, fastmatch, Matrix, scales
 - **Install:** `BiocManager::install("fgsea")`
 

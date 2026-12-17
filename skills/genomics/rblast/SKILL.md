@@ -7,6 +7,15 @@ user-invocable: false
 
 # rblast
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.10.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** Biostrings
+- **Imports:** BiocFileCache
+- **Install:** `BiocManager::install("rBLAST")`
+
 ## Workflows
 
 ### Create Custom Blast Db

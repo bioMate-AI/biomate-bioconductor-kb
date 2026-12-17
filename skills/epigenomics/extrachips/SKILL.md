@@ -7,6 +7,15 @@ user-invocable: false
 
 # extraChIPs
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.18.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** BiocParallel, GenomicRanges, ggplot2, ggside, Seqinfo, SummarizedExperiment, tibble
+- **Imports:** csaw, dplyr, edgeR, forcats, GenomeInfoDb, glue, ggrepel, InteractionSet, IRanges, matrixStats, patchwork, RColorBrewer, rlang, Rsamtools, rtracklayer, S4Vectors, scales, stringr, tidyr, tidyselect, vctrs
+- **Install:** `BiocManager::install("extraChIPs")`
+
 ## Workflows
 
 ### Standard Workflow

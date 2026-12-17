@@ -7,6 +7,14 @@ user-invocable: false
 
 # GeoTcgaData
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 2.14.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** data.table, plyr, cqn, topconfects, SummarizedExperiment
+- **Install:** `BiocManager::install("GeoTcgaData")`
+
 ## Workflows
 
 ### Tcga Id Conversion And Normalization

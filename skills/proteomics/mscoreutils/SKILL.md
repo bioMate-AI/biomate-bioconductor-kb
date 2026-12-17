@@ -11,7 +11,7 @@ user-invocable: false
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.24.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.26.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Imports:** S4Vectors, MASS, clue
 - **Install:** `BiocManager::install("MsCoreUtils")`
 

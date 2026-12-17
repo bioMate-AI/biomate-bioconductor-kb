@@ -7,6 +7,14 @@ user-invocable: false
 
 # gatom
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.12.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** data.table, igraph, BioNet, plyr, XML, sna, intergraph, network, ggnetwork, scales, ggplot2, mwcsr, htmlwidgets, htmltools, shinyCyJS
+- **Install:** `BiocManager::install("gatom")`
+
 ## Workflows
 
 ### Standard Workflow

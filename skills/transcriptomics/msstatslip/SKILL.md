@@ -7,6 +7,14 @@ user-invocable: false
 
 # MSstatsLiP
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.20.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** dplyr, gridExtra, stringr, ggplot2, MSstats, MSstatsConvert, data.table, Biostrings, MSstatsPTM, Rcpp, checkmate, factoextra, ggpubr, purrr, tibble, tidyr, tidyverse, scales, plotly, htmltools
+- **Install:** `BiocManager::install("MSstatsLiP")`
+
 ## Workflows
 
 ### Proteolytic Resistance Analysis

@@ -7,6 +7,14 @@ user-invocable: false
 
 # SpotSweeper
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.10.0 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Imports:** SpatialExperiment, SummarizedExperiment, S4Vectors, BiocNeighbors, SingleCellExperiment, escheR, MASS, ggplot2, BiocParallel
+- **Install:** `BiocManager::install("SpotSweeper")`
+
 ## Workflows
 
 ### Standard Workflow

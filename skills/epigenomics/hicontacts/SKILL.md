@@ -7,6 +7,15 @@ user-invocable: false
 
 # HiContacts
 
+## Dependencies & Environment
+
+> Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
+
+- **Version:** 1.15.3 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
+- **Depends:** HiCExperiment
+- **Imports:** InteractionSet, SummarizedExperiment, GenomicRanges, IRanges, GenomeInfoDb, S4Vectors, BiocGenerics, BiocIO, BiocParallel, RSpectra, Matrix, tibble, tidyr, dplyr, readr, stringr, ggplot2, ggrastr, scales
+- **Install:** `BiocManager::install("HiContacts")`
+
 ## Workflows
 
 ### Standard Workflow
