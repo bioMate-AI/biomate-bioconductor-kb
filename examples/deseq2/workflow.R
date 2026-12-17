@@ -23,8 +23,12 @@ res <- results(dds, contrast = c("condition", "treated", "control"))
 cat("DE results summary:\n")
 summary(res)
 
-# 5. Shrink LFC estimates (apeglm)
-res_shrunk <- lfcShrink(dds, coef = 2, type = "apeglm")
+# 5. Shrink LFC estimates (ashr — preferred)
+# DESeq2 issue #136 (fixed upstream 2026-11-28): type="apeglm"/"normal" can silently
+# FLIP the log2FC sign for outlier-replaced genes (only at n>=7 replicates/group).
+# ashr shrinks the already-cleaned Wald estimate, is immune, and works with contrast=.
+# https://github.com/thelovelab/DESeq2/issues/136
+res_shrunk <- lfcShrink(dds, contrast = c("condition", "treated", "control"), type = "ashr")
 cat("Significant genes (padj < 0.05):",
     sum(res_shrunk$padj < 0.05, na.rm = TRUE), "\n")
 stopifnot(sum(!is.na(res_shrunk$padj)) > 0)

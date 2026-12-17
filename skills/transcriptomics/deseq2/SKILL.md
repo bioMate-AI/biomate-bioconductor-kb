@@ -17,7 +17,7 @@ Differential gene expression analysis based on the negative binomial distributio
 
 > Package-intrinsic requirements from the Bioconductor landing page — reproduce in any R environment.
 
-- **Version:** 1.52.0 · **Bioconductor:** 3.23 · **R:** ≥ 4.6
+- **Version:** 1.54.1 · **Bioconductor:** 3.24 · **R:** ≥ 4.6
 - **Depends:** S4Vectors, IRanges, GenomicRanges, SummarizedExperiment
 - **Imports:** BiocGenerics, Biobase, BiocParallel, matrixStats, locfit, ggplot2, Rcpp, MatrixGenerics
 - **Install:** `BiocManager::install("DESeq2")`
@@ -102,7 +102,12 @@ resultsNames(dds)          # show available coefficients
 
 ```r
 res <- results(dds, contrast=c("condition","trt","ctrl"), alpha=0.05)
-res_shrunk <- lfcShrink(dds, coef="condition_trt_vs_ctrl", type="apeglm")
+# Shrink LFCs with type="ashr" (preferred). DESeq2 issue #136 (fixed upstream
+# 2026-11-28): type="apeglm"/"normal" can silently FLIP the log2FC sign for
+# outlier-replaced genes (only triggered at n>=7 replicates/group). ashr shrinks
+# the already-cleaned Wald estimate, is immune to the flip, and works with a
+# contrast= as well as a coef=. See https://github.com/thelovelab/DESeq2/issues/136
+res_shrunk <- lfcShrink(dds, contrast=c("condition","trt","ctrl"), type="ashr")
 summary(res_shrunk)
 sig <- subset(res_shrunk, padj < 0.05 & abs(log2FoldChange) > 1)
 ```
@@ -197,8 +202,8 @@ Shrink log2 fold-change estimates (STRONGLY RECOMMENDED for ranking/visualisatio
 | Parameter | Description |
 |-----------|-------------|
 | `dds` | DESeqDataSet after DESeq() |
-| `coef` | coefficient name or index (use resultsNames(dds) to see options) |
-| `type` | 'apeglm' (default, best) \| 'ashr' \| 'normal' |
+| `coef` | coefficient name or index (use resultsNames(dds) to see options). With `type="ashr"` you can pass a `contrast=` instead of a `coef=`. |
+| `type` | **'ashr' (preferred)** \| 'apeglm' \| 'normal'. `apeglm` is DESeq2's built-in default, but — per DESeq2 issue #136 (fixed upstream 2026-11-28) — `apeglm`/`normal` can **silently flip the log2FC sign** for genes that underwent outlier replacement (only at n≥7 replicates/group; they refit on original counts while using dispersions from replaced counts). `ashr` shrinks the already-cleaned Wald estimate, algebraically cannot flip sign, and accepts `contrast=`. Use `apeglm` only when you know no outlier replacement occurred (e.g. `minReplicatesForReplace=Inf`) or n<7/group. See [thelovelab/DESeq2#136](https://github.com/thelovelab/DESeq2/issues/136). |
 | `res` | optional: supply existing results() object |
 
 ### `vst()`
@@ -244,7 +249,7 @@ Regularised log2 transformation; better for small n, slower than vst
 
 - Always use raw counts, never pre-normalised values (RPKM/TPM).
 - Pre-filter genes with very low counts: `keep <- rowSums(counts(dds) >= 10) >= 3`
-- Use `lfcShrink(type='apeglm')` for final LFC estimates and volcano/MA plots.
+- Use `lfcShrink(type='ashr')` for final LFC estimates and volcano/MA plots. Prefer `ashr` over `apeglm`/`normal`: the latter can silently flip the LFC sign for outlier-replaced genes at n≥7/group (DESeq2 issue #136, fixed upstream 2026-11-28); `ashr` is immune and also works with a `contrast=`. Reserve `apeglm` for cases with no outlier replacement (`minReplicatesForReplace=Inf`) or n<7/group.
 - For designs with a nuisance variable (batch), put it in `design` as `~ batch + condition`.
 - Use `test='LRT'` when comparing a complex model vs reduced model (time-series, interaction).
 - Check size factors: very large or small values (>5 or <0.2) indicate composition bias.
@@ -257,7 +262,7 @@ Regularised log2 transformation; better for small n, slower than vst
 
 | Alternative | Prefer **this tool** when | Prefer **alternative** when |
 |-------------|--------------------------|-----------------------------|
-| `edgeR` | You have ≥3 replicates per group; you want apeglm LFC shrinkage; you prefer Bayesian-style shrinkage approach. | You have very small n (2 per group); you need quasi-likelihood F-tests; you prefer exact negative binomial tests. |
+| `edgeR` | You have ≥3 replicates per group; you want built-in LFC shrinkage (ashr/apeglm); you prefer a Bayesian-style shrinkage approach. | You have very small n (2 per group); you need quasi-likelihood F-tests; you prefer exact negative binomial tests. |
 | `limma-voom` | You are working with count data from a well-powered experiment (≥5 replicates). | You have microarray data, large n (≥10/group), or want to use linear model contrasts flexibly. |
 | `fishpond (Swish)` | Your data comes from Salmon and you have bootstrap replicates; you want robust transcript-level DE. | You want gene-level DE from any aligner (STAR+featureCounts etc.) without bootstraps. |
 
@@ -341,6 +346,8 @@ res <- results(dds, name="condition_trt_vs_untrt")
 # or to shrink log fold changes association with condition:
 res <- lfcShrink(dds, coef="condition_trt_vs_untrt", type="apeglm")
 ```
+
+> **KB note (not part of the vignette):** the vignette's quick-start example above uses `type="apeglm"`. For production use prefer `type="ashr"` — DESeq2 issue #136 (fixed upstream 2026-11-28) showed `apeglm`/`normal` can silently flip the LFC sign for outlier-replaced genes at n≥7 replicates/group. See the `lfcShrink()` parameter table and Best Practices above, and [thelovelab/DESeq2#136](https://github.com/thelovelab/DESeq2/issues/136).
 
 ### How to get help for DESeq2
 

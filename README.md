@@ -24,7 +24,7 @@ skills/  (200 packages · 12 domains)                  ⭐ = rising star
 
 A package that supports multiple analyses lists each as a `### ` recipe under a **`## Workflows`** section (e.g. DESeq2 → standard / multi-factor / LRT; crisprscore → on-target / off-target / indel scoring). The most-used 100 cover ~56% of Bioconductor analysis-package download volume; the rising-star 100 surface newly-important methods before they reach the top by volume. Beyond this 200-package sample, the full BioMate KB has runnable workflows for **1,818** Bioconductor packages — **~87% of analysis-package download volume** — available via [BioMate Cloud](https://biomate.ai).
 
-**Bioconductor version:** these skills are grounded against **Bioconductor 3.21** (pinned explicitly — `release` is a moving pointer that drops packages as it advances, e.g. several rising stars dropped out of 3.23). The pinned version is recorded in `MANIFEST.json` (`bioconductor_version`); re-fetch a different snapshot with `BIOC_VERSION=… python3 extraction/fetch_authoritative_sources.py`.
+**Bioconductor version:** the current Bioconductor release is **3.24** (released 2026-11-25, R 4.6) — recorded in `MANIFEST.json` (`bioconductor_version`). The download **ranking** (`bioc_pkg_scores.tab`) was refreshed from the live Bioconductor stats on **2026-12-16**. Per-package skill bodies were last **vignette-grounded against Bioconductor 3.23** (`MANIFEST.json` → `grounding_version`); regrounding the 200 bodies to 3.24 is tracked for the next release. The DESeq2 and apeglm skills' version lines were re-verified against their live 3.24 landing pages this refresh (DESeq2 1.54.1, apeglm 1.36.0). Pin a different snapshot with `BIOC_VERSION=… python3 extraction/fetch_authoritative_sources.py`. (`release` is a moving pointer that drops packages as it advances, so the KB records an explicit version rather than tracking `release`.)
 
 ## Full package list
 
@@ -145,7 +145,7 @@ Each `SKILL.md` is a self-contained Claude Code skill file — Claude discovers 
 
 Packages are ordered by Bioconductor's official monthly download score:
 - Source: <https://bioconductor.org/packages/stats/bioc/bioc_pkg_scores.tab>
-- Snapshot taken: 2026-05-21
+- Snapshot taken: 2026-12-16 (3,213 packages; previous snapshot 2026-05-21)
 - Top 100 by download score + 100 analysis rising stars = 200 packages, together **~57% of Bioconductor analysis-package download volume**
 
 Because the ranking is by download volume, the bundle includes both **analysis tools** (DESeq2, edgeR, limma, fgsea, …) and the **core data-structure, I/O, and annotation packages** that nearly every analysis depends on (GenomicRanges, Biostrings, SingleCellExperiment, AnnotationHub, …) — the latter rank highly precisely because they are imported everywhere. Both are useful to an agent: the analysis packages teach *how to analyze*, the foundational ones *how to represent and load* the data.
@@ -197,8 +197,10 @@ The extraction code (`extraction/extract_skill.py`) is intentionally minimal (~3
 
 ## Versioning
 
-**v2.0.0** (2026-06-15) — full history in **[CHANGELOG.md](CHANGELOG.md)**. Skills are pinned to
-**Bioconductor 3.21** (recorded in `MANIFEST.json`).
+**v2.1.0** (2026-12-16) — full history in **[CHANGELOG.md](CHANGELOG.md)**. Current Bioconductor
+release **3.24** (recorded in `MANIFEST.json`); ranking source refreshed to the live 2026-12-16
+snapshot; per-package bodies vignette-grounded at **3.23** (regrounding to 3.24 tracked). This
+release also fixes the DESeq2 `lfcShrink` sign-flip guidance (prefer `type="ashr"`; DESeq2 #136).
 
 Since v1.0.0: coverage doubled to **200 packages** (added the top 100 rising stars), per-package
 `## Workflows` recipes, and a full package table + coverage charts.

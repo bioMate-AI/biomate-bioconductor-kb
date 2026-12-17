@@ -1,6 +1,7 @@
 {
-  "version": "2.0.0",
-  "generated_at": "2026-06-15T00:00:00+00:00",
+  "version": "2.1.0",
+  "generated_at": "2026-12-16T00:00:00+00:00",
+  "packages_generated_at": "2026-06-15T00:00:00+00:00",
   "total_packages": 200,
   "skipped": 0,
   "by_domain": {
@@ -1521,5 +1522,10 @@
     }
   ],
   "rising_stars_added": 100,
-  "bioconductor_version": "3.21"
+  "bioconductor_version": "3.24",
+  "bioconductor_release_date": "2026-11-25",
+  "grounding_version": "3.23",
+  "ranking_snapshot_date": "2026-12-16",
+  "ranking_snapshot_packages": 3213,
+  "refresh_notes": "v2.1.0 (2026-12-16): bioconductor_version advanced 3.21 -> 3.24 (current release, R 4.6); bioc_pkg_scores.tab refreshed from live Bioconductor stats (3213 packages). The per-package `score` fields and skill bodies below are from the 2026-06-15 generation (grounding_version 3.23) and were NOT re-derived this refresh; DESeq2 and apeglm version lines were re-verified against live 3.24 landing pages (DESeq2 1.54.1, apeglm 1.36.0). DESeq2 lfcShrink guidance corrected to prefer type=ashr (DESeq2 #136). No shipped package was removed/deprecated from Bioconductor. Top-100-by-download selection churn vs the old snapshot: entered {UCell, decoupleR, xcms, scrapper, marray}; dropped below rank 100 {ggbio, gdsfmt, topGO, msa, microbiome} (retained in the bundle). The 5 newly-top-100 packages are tracked for addition at the next full regrounding."
 }
