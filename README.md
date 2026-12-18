@@ -22,7 +22,7 @@ skills/  (200 packages · 12 domains)                  ⭐ = rising star
 └── metabolomics/     (1  — ⭐ rgoslin)
 ```
 
-A package that supports multiple analyses lists each as a `### ` recipe under a **`## Workflows`** section (e.g. DESeq2 → standard / multi-factor / LRT; crisprscore → on-target / off-target / indel scoring). The most-used 100 cover ~56% of Bioconductor analysis-package download volume; the rising-star 100 surface newly-important methods before they reach the top by volume. Beyond this 200-package sample, the full BioMate KB has runnable workflows for **1,818** Bioconductor packages — **~87% of analysis-package download volume** — available via [BioMate Cloud](https://biomate.ai).
+A package that supports multiple analyses lists each as a `### ` recipe under a **`## Workflows`** section (e.g. DESeq2 → standard / multi-factor / LRT; crisprscore → on-target / off-target / indel scoring). The most-used 100 are the highest-download Bioconductor analysis packages; the rising-star 100 surface newly-important methods before they reach the top by volume. Beyond this 200-package sample, the full BioMate KB has runnable workflows for **1,818** Bioconductor packages, available via [BioMate Cloud](https://biomate.ai).
 
 **Bioconductor version:** the current Bioconductor release is **3.24** (released 2026-11-25, R 4.6) — recorded in `MANIFEST.json` (`bioconductor_version`). The download **ranking** (`bioc_pkg_scores.tab`) was refreshed from the live Bioconductor stats on **2026-12-16**. The 200 per-package **Dependencies & Environment** blocks (Version · Depends · Imports) were **re-grounded to Bioconductor 3.24** (`MANIFEST.json` → `grounding_version` = `3.24`) from the live release VIEWS manifests fetched **2026-12-17** (`https://bioconductor.org/packages/3.24/bioc/VIEWS` + the `/data/annotation` and `/data/experiment` VIEWS). 196 packages resolved to their live 3.24 version/dependencies; 4 deprecated/removed packages (LinTInd, supersigs, granulator, SGCP) carry an explicit "not present in 3.24" note rather than a fabricated version. The DESeq2 and apeglm `lfcShrink` ashr guidance (DESeq2 #136) is intact. Pin a different snapshot with `BIOC_VERSION=… python3 extraction/fetch_authoritative_sources.py`. (`release` is a moving pointer that drops packages as it advances, so the KB records an explicit version rather than tracking `release`.)
 
@@ -48,7 +48,7 @@ LRT; crisprScore → 6 scoring recipes).
 Two ranked sets of 100:
 
 - **Top 100 by downloads** — ranked purely by the official Bioconductor download score
-  (`bioc_pkg_scores.tab`). These cover **~56% of Bioconductor analysis-package download volume**. Because the rank
+  (`bioc_pkg_scores.tab`). Because the rank
   is by raw volume, this set includes both **analysis tools** (DESeq2, edgeR, limma, fgsea, …) and
   the **foundational data-structure / I/O / annotation** packages nearly every analysis imports
   (GenomicRanges, Biostrings, SingleCellExperiment, AnnotationHub, …).
@@ -57,11 +57,9 @@ Two ranked sets of 100:
   (year-over-year download growth + ≥ 3,000 distinct download IPs), ranked by 2025 downloads. They
   surface newly-important methods *before* they reach the top by raw volume.
 
-Together these 200 packages cover **~57% of Bioconductor's analysis-package download volume**
-(foundational infrastructure and data-container packages — which alone are ~40% of raw
-downloads — are not counted as analysis volume). The full **BioMate-KB** goes much further:
-runnable workflows for **1,818** analysis packages — **~87% of analysis-package download
-volume**.
+Together these 200 packages span the most-downloaded and fastest-rising Bioconductor
+analysis packages. The full **BioMate-KB** goes much further: runnable workflows for
+**1,818** analysis packages.
 
 > **Note on domains.** Domain labels come from BioMate's catalog and are intentionally coarse —
 > *transcriptomics* is a broad catch-all that absorbs most single-cell, spatial, and gene-set tools
@@ -107,7 +105,7 @@ For all tutorials (single-cell Seurat, DNA methylation, bispecific antibody desi
 
 This bundle covers 200 Bioconductor packages (top 100 by downloads + 100 rising stars). **[BioMate AI](https://www.biomate.ai)** gives you:
 
-- **Broad Bioconductor coverage** — runnable workflows for **1,818** packages (**~87%** of analysis-package download volume), plus nf-core and drug-discovery pipelines across genomics, proteomics, and more
+- **Broad Bioconductor coverage** — runnable workflows for **1,818** packages, plus nf-core and drug-discovery pipelines across genomics, proteomics, and more
 - **Efficient parallel computing** — workflows run in the cloud with automatic scaling, no cluster setup required
 - **Interactive visualization & analysis** — inspect, filter, and re-run results through linked charts and per-step QC dashboards, with AI-assisted interpretation that links every claim back to the underlying data
 - **Reproducible reporting** — methods and results documents generated with complete parameter and software-version provenance, formatted for publication and audit
@@ -146,7 +144,7 @@ Each `SKILL.md` is a self-contained Claude Code skill file — Claude discovers 
 Packages are ordered by Bioconductor's official monthly download score:
 - Source: <https://bioconductor.org/packages/stats/bioc/bioc_pkg_scores.tab>
 - Snapshot taken: 2026-12-16 (3,213 packages; previous snapshot 2026-05-21)
-- Top 100 by download score + 100 analysis rising stars = 200 packages, together **~57% of Bioconductor analysis-package download volume**
+- Top 100 by download score + 100 analysis rising stars = 200 packages, spanning the most-downloaded and fastest-rising analysis packages
 
 Because the ranking is by download volume, the bundle includes both **analysis tools** (DESeq2, edgeR, limma, fgsea, …) and the **core data-structure, I/O, and annotation packages** that nearly every analysis depends on (GenomicRanges, Biostrings, SingleCellExperiment, AnnotationHub, …) — the latter rank highly precisely because they are imported everywhere. Both are useful to an agent: the analysis packages teach *how to analyze*, the foundational ones *how to represent and load* the data.
 
